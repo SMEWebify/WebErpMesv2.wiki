@@ -4,7 +4,7 @@
 ### 1. Clone GitHub repo for this project locally
 
 Find a location on your computer where you want to store the project
-**Note: ** Make sure you have git installed locally on your computer first
+_**Note: ** Make sure you have git installed locally on your computer first_
 
 ```bash
 git clone billyboy35/WebErpMesv2
