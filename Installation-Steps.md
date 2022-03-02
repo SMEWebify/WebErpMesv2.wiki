@@ -7,7 +7,7 @@ Find a location on your computer where you want to store the project
 **Note: ** Make sure you have git installed locally on your computer first
 
 ```bash
-git clone linktogithubrepo.com/ projectName
+git clone billyboy35/WebErpMesv2
 ```
 
 ### 2. Install Composer Dependencies
