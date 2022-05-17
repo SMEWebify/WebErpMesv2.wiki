@@ -13,9 +13,8 @@ If you want to see new features or change a way of working, don't hesitate to op
 
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|   
-| Customers          |      X      |      -     |     
-| Quality            |      X      |      -     |     
-| Products           |      X      |      -     |    
+| Customers          |      X      |      -     | Printed document            |      X      |      -     |          
+| Products           |      X      |      -     | Quality                     |      X      |      -     |   
 | Quote              |      X      |      -     | Quote to Order Transfer     |      X      |      -     |     
 | Order              |      X      |      -     | Order to Delevery note Tr*  |      X      |      -     |    
 | Order confirm      |      X      |      -     |    
@@ -26,4 +25,5 @@ If you want to see new features or change a way of working, don't hesitate to op
 | Purchase quotation |      X      |      -     | Pur quote to Pur Order Tr*  |      X      |      -     |   
 | Purchase order     |      X      |      -     |     
 | Receipt            |      X      |      -     |
-| Printed document   |      -      |      X     | 
+| Purchase Invoices  |      X      |      -     |
+
