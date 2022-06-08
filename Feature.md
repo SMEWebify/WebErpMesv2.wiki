@@ -5,11 +5,18 @@ If you want to see new features or change a way of working, don't hesitate to op
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
 | E-mail management  |      -      |      X     | E-mail send document       |      -      |      X     | 
-| Notification system        |      -      |      X     |  Document storage           |      -      |      X     |
-| Gant schedule              |      -      |      X     |
 | User role                  |      -      |      X     |
 
-# 1.00 release
+# 1.02 release [(project)](https://github.com/billyboy35/WebErpMesv2/projects/4)
+| Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
+|--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
+| Gant schedule              |      -      |      X     |
+
+# 1.01 [(project)](https://github.com/billyboy35/WebErpMesv2/projects/3)
+| Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
+|--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:| 
+| Notification system        |      -      |      X     |  Document storage           |      -      |      X     |
+# 1.00 release [(project)](https://github.com/billyboy35/WebErpMesv2/projects/2)
 
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|   
