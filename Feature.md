@@ -6,6 +6,8 @@ If you want to see new features or change a way of working, don't hesitate to op
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
 | E-mail management  |      -      |      X     | E-mail send document       |      -      |      X     | 
 | User role                  |      -      |      X     |
+| Standard BOM               |      -      |      X     |
+| Multi level BOM            |      -      |      X     |
 
 # 1.02 release [(project)](https://github.com/billyboy35/WebErpMesv2/projects/4)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
