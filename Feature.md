@@ -6,18 +6,18 @@ If you want to see new features or change a way of working, don't hesitate to op
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
 | E-mail management  |      -      |      X     | E-mail send document       |      -      |      X     | 
 | User role                  |      -      |      X     |
-| Standard BOM               |      -      |      X     |
 | Multi level BOM            |      -      |      X     |
 
 # 1.02 release [(project)](https://github.com/billyboy35/WebErpMesv2/projects/4)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
 | [Gant schedule](https://github.com/billyboy35/WebErpMesv2/issues/27)              |      -      |      X     |
+| [Standard BOM](https://github.com/billyboy35/WebErpMesv2/issues/60)              |      -      |      X     |
 
 # 1.01 [(project)](https://github.com/billyboy35/WebErpMesv2/projects/3)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:| 
-| [Notification system](https://github.com/billyboy35/WebErpMesv2/issues/43)        |      -      |      X     |  Document storage           |      -      |      X     |
+| [Notification system](https://github.com/billyboy35/WebErpMesv2/issues/43)        |      -      |      X     |  [Document storage](https://github.com/billyboy35/WebErpMesv2/issues/59)           |      -      |      X     |
 # 1.00 release [(project)](https://github.com/billyboy35/WebErpMesv2/projects/2)
 
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
