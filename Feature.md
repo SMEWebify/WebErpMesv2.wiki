@@ -13,6 +13,8 @@ If you want to see new features or change a way of working, don't hesitate to op
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
 | [Gant schedule](https://github.com/billyboy35/WebErpMesv2/issues/27)              |      -      |      X     |
 | [Standard BOM](https://github.com/billyboy35/WebErpMesv2/issues/60)              |      -      |      X     |
+| [Multi-language](https://github.com/billyboy35/WebErpMesv2/issues/66)              |      -      |      X     |
+
 
 # 1.01 [(project)](https://github.com/billyboy35/WebErpMesv2/projects/3)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
