@@ -21,6 +21,9 @@ If you want to see new features or change a way of working, don't hesitate to op
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:| 
 | [Notification system](https://github.com/billyboy35/WebErpMesv2/issues/43)        |      -      |      X     |  [Document storage](https://github.com/billyboy35/WebErpMesv2/issues/59)           |      -      |      X     |
 | [Quick import customer from excel ](https://github.com/billyboy35/WebErpMesv2/issues/49)        |      X      |      -     |      [Add generic Task](https://github.com/billyboy35/WebErpMesv2/issues/48)      |      X      |      -     | 
+| [Dark mode](billyboy35/WebErpMesv2/issues/67)        |      X      |      -     |  
+
+
 
 # 1.00 release [(project)](https://github.com/billyboy35/WebErpMesv2/projects/2)
 
