@@ -11,7 +11,7 @@ Welcome to the WebErpMesv2 wiki!
 
 ***
 
-* First Step (coming soon)
+* [First Steps](https://github.com/billyboy35/WebErpMesv2/wiki/First-Step) (coming soon)
 
 Pages (coming soon)
 
@@ -20,7 +20,7 @@ Pages (coming soon)
 | Dashbard           | Printed document            | Methods              |
 | Companies          |                             | Accounting           |
 | Products           | Quality                     | Users                |
-| Quote              | Quote to Order Transfer     | Your company         |
+| Quote              | Quote to Order Transfer     | [Factory](https://github.com/billyboy35/WebErpMesv2/wiki/Factory-(settings))        |
 | Order              | Order to Delevery note Tr*  | Profile              |
 | Task               |                             |
 | Delivery note      | Delevery  to Invoice Tr*    |
