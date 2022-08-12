@@ -18,7 +18,7 @@ Pages (coming soon)
 | Page               | Secondary Features          | Settings             |
 |--------------------| ----------------------------| ---------------------|
 | Dashbard           | Printed document            | Methods              |
-| Companies          |                             | Accounting           |
+| Companies          |                             | [Accounting](https://github.com/billyboy35/WebErpMesv2/wiki/Accounting)           |
 | Products           | Quality                     | Users                |
 | Quote              | Quote to Order Transfer     | [Factory](https://github.com/billyboy35/WebErpMesv2/wiki/Factory-(settings))        |
 | Order              | Order to Delevery note Tr*  | Profile              |
