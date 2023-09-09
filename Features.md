@@ -5,16 +5,16 @@ If you want to see new features or change a way of working, don't hesitate to op
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
 | E-mail management  |      -      |      X     | E-mail send document       |      -      |      X     | 
-| User role                  |      -      |      X     |
+| User role                  |      X      |      -     |
 | Multi level BOM            |      -      |      X     |
 
 # 1.03 release [(project)](https://github.com/billyboy35/WebErpMesv2/projects/7)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
-| [Multi-language support](https://github.com/billyboy35/WebErpMesv2/issues/66)             |      -      |      X     |
-| [Add manufacturing information for quote & order line #99](https://github.com/billyboy35/WebErpMesv2/issues/99)              |      -      |      X     |
-| [Csv import line #103](https://github.com/billyboy35/WebErpMesv2/issues/103)             |      -      |      X     |
-| [Task declaration page #105](https://github.com/billyboy35/WebErpMesv2/issues/105)             |      -      |      X     |
+| [Multi-language support](https://github.com/billyboy35/WebErpMesv2/issues/66)             |      X      |      -     |
+| [Add manufacturing information for quote & order line #99](https://github.com/billyboy35/WebErpMesv2/issues/99)              |      X      |      -     |
+| [Csv import line #103](https://github.com/billyboy35/WebErpMesv2/issues/103)             |      X      |      -     |
+| [Task declaration page #105](https://github.com/billyboy35/WebErpMesv2/issues/105)             |      X      |      -     |
 
 # 1.02 release [(project)](https://github.com/billyboy35/WebErpMesv2/projects/4)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
