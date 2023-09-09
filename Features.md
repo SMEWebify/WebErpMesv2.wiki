@@ -5,7 +5,7 @@ If you want to see new features or change a way of working, don't hesitate to op
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
 | E-mail management  |      -      |      X     | E-mail send document       |      -      |      X     | 
-| User role                  |      X      |      -     |
+| [User Role](https://github.com/SMEWebify/WebErpMesv2/issues/74)                  |      X      |      -     |
 | Multi level BOM            |      -      |      X     |
 
 # 1.03 release [(project)](https://github.com/billyboy35/WebErpMesv2/projects/7)
