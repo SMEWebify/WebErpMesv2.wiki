@@ -5,51 +5,44 @@ If you want to see new features or change a way of working, don't hesitate to op
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
 | E-mail management  |      -      |      X     | E-mail send document       |      -      |      X     | 
+| [Standard BOM](https://github.com/billyboy35/WebErpMesv2/issues/60)              |      -      |      X     |
 | Multi level BOM            |      -      |      X     |
 
 # 1.06 release [(project)](https://github.com/SMEWebify/WebErpMesv2/projects/10)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
-| [Ability to create a product/item from an order line](https://github.com/SMEWebify/WebErpMesv2/issues/165)             |      X      |      -     |
+| [Ability to create a product/item from an order line](https://github.com/SMEWebify/WebErpMesv2/issues/165)             |      X      |      -     | [Online Status & Last Seen](https://github.com/SMEWebify/WebErpMesv2/issues/190)             |      X      |      -     |
 | [STL viewer](https://github.com/SMEWebify/WebErpMesv2/issues/200)             |      X      |      -     |
-| [Online Status & Last Seen](https://github.com/SMEWebify/WebErpMesv2/issues/190)             |      X      |      -     |
 | [Service load rate](https://github.com/SMEWebify/WebErpMesv2/issues/175)             |      X      |      -     |
 
 # 1.05 release [(project)](https://github.com/SMEWebify/WebErpMesv2/projects/9)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
-| [Employment contract](https://github.com/SMEWebify/WebErpMesv2/issues/113)             |      X      |      -     |
-| [Create the human resources page](https://github.com/SMEWebify/WebErpMesv2/issues/145)             |      X      |      -     |
-| [Have the delivered curve on the dashboard](https://github.com/SMEWebify/WebErpMesv2/issues/170)              |      X      |      -     |
-| [Manage the end of internal orders](https://github.com/SMEWebify/WebErpMesv2/issues/156)             |      X      |      -     |
-| [Manage leave requests](https://github.com/SMEWebify/WebErpMesv2/issues/146)             |      X      |      -     |
-| [Make announcements on the dashboard](https://github.com/SMEWebify/WebErpMesv2/issues/149)             |      X      |      -     |
+| [Employment contract](https://github.com/SMEWebify/WebErpMesv2/issues/113)             |      X      |      -     | [Make announcements on the dashboard](https://github.com/SMEWebify/WebErpMesv2/issues/149)             |      X      |      -     |
+| [Create the human resources page](https://github.com/SMEWebify/WebErpMesv2/issues/145)             |      X      |      -     | [Have the delivered curve on the dashboard](https://github.com/SMEWebify/WebErpMesv2/issues/170)              |      X      |      -     |
+| [Manage leave requests](https://github.com/SMEWebify/WebErpMesv2/issues/146)             |      X      |      -     | [Manage the end of internal orders](https://github.com/SMEWebify/WebErpMesv2/issues/156)             |      X      |      -     |
 | [User Role](https://github.com/SMEWebify/WebErpMesv2/issues/74)                  |      X      |      -     |
 
 # 1.04 release [(project)](https://github.com/SMEWebify/WebErpMesv2/projects/8)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
-| [Integrate CRM Lead Management](https://github.com/SMEWebify/WebErpMesv2/issues/114)             |      X      |      -     |
-| [Add user information](https://github.com/SMEWebify/WebErpMesv2/issues/142)              |      X      |      -     |
-| [Have graphs of quotes and orders](https://github.com/SMEWebify/WebErpMesv2/issues/106)             |      X      |      -     |
+| [Integrate CRM Lead Management](https://github.com/SMEWebify/WebErpMesv2/issues/114)             |      X      |      -     | [Have graphs of quotes and orders](https://github.com/SMEWebify/WebErpMesv2/issues/106)             |      X      |      -     |
+| [Add user information](https://github.com/SMEWebify/WebErpMesv2/issues/142)              |      X      |      -     | [Have access to the task activity from the command](https://github.com/SMEWebify/WebErpMesv2/issues/125)             |      X      |      -     |
 | [Include external elements (or products) in the BOM](https://github.com/SMEWebify/WebErpMesv2/issues/141)             |      X      |      -     |
-| [Have access to the task activity from the command](https://github.com/SMEWebify/WebErpMesv2/issues/125)             |      X      |      -     |
 | [Add link to manage task from task list](https://github.com/SMEWebify/WebErpMesv2/issues/137)             |      X      |      -     |
 
 # 1.03 release [(project)](https://github.com/billyboy35/WebErpMesv2/projects/7)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
-| [Multi-language support](https://github.com/billyboy35/WebErpMesv2/issues/66)             |      X      |      -     |
+| [Multi-language support](https://github.com/billyboy35/WebErpMesv2/issues/66)             |      X      |      -     | [Break Down not update statu task on order line](https://github.com/SMEWebify/WebErpMesv2/issues/122)             |      X      |      -     |
 | [Add manufacturing information for quote & order line #99](https://github.com/billyboy35/WebErpMesv2/issues/99)              |      X      |      -     |
 | [Csv import line #103](https://github.com/billyboy35/WebErpMesv2/issues/103)             |      X      |      -     |
 | [Task declaration page #105](https://github.com/billyboy35/WebErpMesv2/issues/105)             |      X      |      -     |
-| [Break Down not update statu task on order line](https://github.com/SMEWebify/WebErpMesv2/issues/122)             |      X      |      -     |
 
 # 1.02 release [(project)](https://github.com/billyboy35/WebErpMesv2/projects/4)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
 | [Gant schedule](https://github.com/billyboy35/WebErpMesv2/issues/27)              |      X      |      -     |
-| [Standard BOM](https://github.com/billyboy35/WebErpMesv2/issues/60)              |      X      |      -     |
 | [Multi-language](https://github.com/billyboy35/WebErpMesv2/issues/66)              |      X      |      -     |
 
 
@@ -60,11 +53,6 @@ If you want to see new features or change a way of working, don't hesitate to op
 | [Quick import customer from excel ](https://github.com/billyboy35/WebErpMesv2/issues/49)        |      X      |      -     |      [Add generic Task](https://github.com/billyboy35/WebErpMesv2/issues/48)      |      X      |      -     | 
 | [Dark mode](https://github.com/billyboy35/WebErpMesv2/issues/67)        |      X      |      -     |  [API read data acces for order](https://github.com/billyboy35/WebErpMesv2/issues/75)           |      X      |      -     |
 | [Calendar order date](https://github.com/billyboy35/WebErpMesv2/issues/30)        |      X      |      -     |   [Log activity](https://github.com/billyboy35/WebErpMesv2/issues/68)           |      X      |      -     |
-
-
-
-
-
 
 
 # 1.00 release [(project)](https://github.com/billyboy35/WebErpMesv2/projects/2)
