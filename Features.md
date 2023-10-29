@@ -7,6 +7,14 @@ If you want to see new features or change a way of working, don't hesitate to op
 | E-mail management  |      -      |      X     | E-mail send document       |      -      |      X     | 
 | Multi level BOM            |      -      |      X     |
 
+# 1.06 release [(project)](https://github.com/SMEWebify/WebErpMesv2/projects/10)
+| Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
+|--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
+| [Ability to create a product/item from an order line](https://github.com/SMEWebify/WebErpMesv2/issues/165)             |      X      |      -     |
+| [STL viewer](https://github.com/SMEWebify/WebErpMesv2/issues/200)             |      X      |      -     |
+| [Online Status & Last Seen](https://github.com/SMEWebify/WebErpMesv2/issues/190)             |      X      |      -     |
+| [Service load rate](https://github.com/SMEWebify/WebErpMesv2/issues/175)             |      X      |      -     |
+
 # 1.05 release [(project)](https://github.com/SMEWebify/WebErpMesv2/projects/9)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
