@@ -46,7 +46,7 @@ If you want to see new features or change a way of working, don't hesitate to op
 | [Multi-language](https://github.com/billyboy35/WebErpMesv2/issues/66)              |      X      |      -     |
 
 
-# 1.01 [(project)](https://github.com/billyboy35/WebErpMesv2/projects/3)
+# 1.01 release  [(project)](https://github.com/billyboy35/WebErpMesv2/projects/3)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:| 
 | [Notification system](https://github.com/billyboy35/WebErpMesv2/issues/43)        |      X      |      -     |  [Document storage](https://github.com/billyboy35/WebErpMesv2/issues/59)           |      X      |      -     |
