@@ -11,13 +11,12 @@ Welcome to the WebErpMesv2 wiki!
 
 ***
 
-* [First Steps](https://github.com/billyboy35/WebErpMesv2/wiki/First-Step) (coming soon)
+* [First Steps](https://github.com/billyboy35/WebErpMesv2/wiki/First-Step)
 
-Pages (coming soon)
 
 | Page               | Secondary Features          | Settings             |
 |--------------------| ----------------------------| ---------------------|
-| Dashbard           | Printed document            | Methods              |
+| [Dashboard](https://github.com/SMEWebify/WebErpMesv2/wiki/Dashboard)           | Printed document            | Methods              |
 | Companies          |                             | [Accounting](https://github.com/billyboy35/WebErpMesv2/wiki/Accounting)           |
 | Products           | Quality                     | Users                |
 | Quote              | Quote to Order Transfer     | [Factory](https://github.com/billyboy35/WebErpMesv2/wiki/Factory-(settings))        |
