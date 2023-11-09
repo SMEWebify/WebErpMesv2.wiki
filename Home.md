@@ -19,6 +19,7 @@ Welcome to the WebErpMesv2 wiki!
 | [Dashboard](https://github.com/SMEWebify/WebErpMesv2/wiki/Dashboard)           | Printed document            | Methods              |
 | [Companies](https://github.com/SMEWebify/WebErpMesv2/wiki/Companies)          |                             | [Accounting](https://github.com/billyboy35/WebErpMesv2/wiki/Accounting)           |
 | Products           | Quality                     | Users                |
+| Leads              |                             | Human resources     |
 | Quote              | Quote to Order Transfer     | [Factory](https://github.com/billyboy35/WebErpMesv2/wiki/Factory-(settings))        |
 | Order              | Order to Delevery note Tr*  | Profile              |
 | Task               |                             |
