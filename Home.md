@@ -1,4 +1,4 @@
-Welcome to the WebErpMesv2 wiki!
+![image](https://github.com/SMEWebify/WebErpMesv2/assets/75578469/0b936a12-5e01-4f21-b72c-3479012b1513)
 
 ***
 
