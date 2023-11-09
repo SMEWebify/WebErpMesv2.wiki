@@ -17,7 +17,7 @@ Welcome to the WebErpMesv2 wiki!
 | Page               | Secondary Features          | Settings             |
 |--------------------| ----------------------------| ---------------------|
 | [Dashboard](https://github.com/SMEWebify/WebErpMesv2/wiki/Dashboard)           | Printed document            | Methods              |
-| Companies          |                             | [Accounting](https://github.com/billyboy35/WebErpMesv2/wiki/Accounting)           |
+| [Companies](https://github.com/SMEWebify/WebErpMesv2/wiki/Companies)          |                             | [Accounting](https://github.com/billyboy35/WebErpMesv2/wiki/Accounting)           |
 | Products           | Quality                     | Users                |
 | Quote              | Quote to Order Transfer     | [Factory](https://github.com/billyboy35/WebErpMesv2/wiki/Factory-(settings))        |
 | Order              | Order to Delevery note Tr*  | Profile              |
