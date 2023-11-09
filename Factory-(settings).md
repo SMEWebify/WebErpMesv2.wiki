@@ -2,3 +2,6 @@
 ![1659990184310](https://user-images.githubusercontent.com/75578469/184434308-6a22b5f2-47c9-407c-9b4d-e35434adf63e.png)
 ![1659990303697](https://user-images.githubusercontent.com/75578469/184434316-2b7be755-058a-439c-b326-f8dbebd52fff.png)
 ![1659990366828](https://user-images.githubusercontent.com/75578469/184434329-8693e858-0fef-4cd5-9b8f-4b7a1f4ecee0.png)
+![1699568736022](https://github.com/SMEWebify/WebErpMesv2/assets/75578469/70a312dc-3321-4a84-a587-6ca9442f52fd)
+![1699568818497](https://github.com/SMEWebify/WebErpMesv2/assets/75578469/b3bc91e4-41b4-42ad-844f-57d491dfe450)
+![1699568786637](https://github.com/SMEWebify/WebErpMesv2/assets/75578469/95dba780-c7ec-443c-b113-97662788b9d2)
