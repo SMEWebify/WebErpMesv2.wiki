@@ -18,10 +18,10 @@
 |--------------------| ----------------------------| ---------------------|
 | [Dashboard](https://github.com/SMEWebify/WebErpMesv2/wiki/Dashboard)           | Printed document            | Methods              |
 | [Companies](https://github.com/SMEWebify/WebErpMesv2/wiki/Companies)          |                             | [Accounting](https://github.com/billyboy35/WebErpMesv2/wiki/Accounting)           |
-| Products           | Quality                     | Users                |
-| Leads              |                             | Human resources     |
+| [Products](https://github.com/SMEWebify/WebErpMesv2/wiki/Products)           | Quality                     | Users                |
+| [Leads](https://github.com/SMEWebify/WebErpMesv2/wiki/Leads)              |                             | Human resources     |
 | Quote              | Quote to Order Transfer     | [Factory](https://github.com/billyboy35/WebErpMesv2/wiki/Factory-(settings))        |
-| Order              | Order to Delevery note Tr*  | Profile              |
+| Order              | Order to Delevery note Tr*  | [Profile](https://github.com/SMEWebify/WebErpMesv2/wiki/Profile)             |
 | Task               |                             |
 | Delivery note      | Delevery  to Invoice Tr*    |
 | Invoices           |                             |   
