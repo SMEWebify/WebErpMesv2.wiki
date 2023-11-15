@@ -64,7 +64,12 @@ To creer des données WEMwithout dummy simply run
 ```bash
 php artisan db:seed
 ```
+or to have a full admin user :
 
+```bash
+php artisan db:seed --class=PermissionTableSeeder
+ php artisan db:seed --class=CreateAdminUserSeeder
+```
 
 ***
 
