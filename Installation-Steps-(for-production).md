@@ -49,6 +49,13 @@
 
 > `php artisan storage:link`
 
+### 12. Run admin Seeder
+> `
+php artisan db:seed --class=PermissionTableSeeder`
+> `
+php artisan db:seed --class=CreateAdminUserSeeder`
+
+
 
 ***
 
