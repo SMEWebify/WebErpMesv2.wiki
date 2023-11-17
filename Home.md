@@ -16,7 +16,7 @@
 
 | Page               | Secondary Features          | Settings             |
 |--------------------| ----------------------------| ---------------------|
-| [Dashboard](https://github.com/SMEWebify/WebErpMesv2/wiki/Dashboard)           | Printed document            | Methods              |
+| [Dashboard](https://github.com/SMEWebify/WebErpMesv2/wiki/Dashboard)           | Printed document            | [Methods](https://github.com/SMEWebify/WebErpMesv2/wiki/Methods)              |
 | [Companies](https://github.com/SMEWebify/WebErpMesv2/wiki/Companies)          |                             | [Accounting](https://github.com/billyboy35/WebErpMesv2/wiki/Accounting)           |
 | [Products](https://github.com/SMEWebify/WebErpMesv2/wiki/Products)           | Quality                     | Users                |
 | [Leads](https://github.com/SMEWebify/WebErpMesv2/wiki/Leads)              |                             | Human resources     |
