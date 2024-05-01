@@ -29,4 +29,4 @@
 | Purchase quotation | Pur quote to Pur Order Tr*  | 
 | Purchase order     |                             |   
 | Purchase Receipt   |                             |
-| Purchase Invoices  |                             |
+| Purchase Invoices  |                             | [API](https://github.com/SMEWebify/WebErpMesv2/wiki/API)
