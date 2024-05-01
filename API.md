@@ -265,3 +265,48 @@
    ]
 }
 ```
+
+### URL : api/tasks/ (list)
+### URL : api/tasks/2
+
+
+```json
+{
+   "data":{
+      "id":4,
+      "label":"Study",
+      "ordre":1,
+      "quote_lines_id":null,
+      "order_lines_id":3,
+      "products_id":null,
+      "sub_assembly_id":null,
+      "methods_services_id":1,
+      "setting_time":"0.001",
+      "unit_time":"0.001",
+      "remaining_time":null,
+      "status_id":4,
+      "type":1,
+      "delay":null,
+      "qty":1,
+      "qty_init":1,
+      "qty_aviable":null,
+      "unit_cost":"0.001",
+      "unit_price":"0.001",
+      "methods_units_id":0,
+      "x_size":null,
+      "y_size":null,
+      "z_size":null,
+      "x_oversize":null,
+      "y_oversize":null,
+      "z_oversize":null,
+      "diameter":null,
+      "diameter_oversize":null,
+      "to_schedule":null,
+      "end_date":"2023-12-06 15:59:45",
+      "not_recalculate":0,
+      "material":null,
+      "thickness":null,
+      "weight":null
+   }
+}
+```
