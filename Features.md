@@ -8,6 +8,22 @@ If you want to see new features or change a way of working, don't hesitate to op
 | [Standard BOM](https://github.com/billyboy35/WebErpMesv2/issues/60)              |      -      |      X     |
 | Multi level BOM            |      -      |      X     |
 
+# 1.08 release [(project)](https://github.com/SMEWebify/WebErpMesv2/projects/12)
+| Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
+|--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
+| [Take photo of packtage befor delevery #290](https://github.com/SMEWebify/WebErpMesv2/issues/290)          |      X      |      -     | [RGPD Rules #299](https://github.com/SMEWebify/WebErpMesv2/issues/299)           |      X      |      -     |  
+|[General Conditions of Sale (CGV) #294](https://github.com/SMEWebify/WebErpMesv2/issues/294)           |      X      |      -     | 
+|[Add drawing file of product #308](https://github.com/SMEWebify/WebErpMesv2/issues/308)           |      X      |      -     | 
+|[Display of stocks and requirements #321](https://github.com/SMEWebify/WebErpMesv2/issues/321)           |      X      |      -     |  [Create in/out stock #318](https://github.com/SMEWebify/WebErpMesv2/issues/318)           |      X      |      -     |  
+|[Be able to manage tasks for sub-assembly #334](https://github.com/SMEWebify/WebErpMesv2/issues/334)           |      X      |      -     | 
+
+# 1.07 release [(project)](https://github.com/SMEWebify/WebErpMesv2/projects/11)
+| Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
+|--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
+| [SVG viewer #252](https://github.com/SMEWebify/WebErpMesv2/issues/252)           |      X      |      -     | 
+| [Gest page quote or order #247](https://github.com/SMEWebify/WebErpMesv2/issues/247)           |      X      |      -     | 
+| [Opportunity page #228](https://github.com/SMEWebify/WebErpMesv2/issues/228)           |      X      |      -     | 
+
 # 1.06 release [(project)](https://github.com/SMEWebify/WebErpMesv2/projects/10)
 | Features           | Implemented | To be done | Secondary Features          | Implemented | To be done |    
 |--------------------|:-----------:|:----------:| ----------------------------|:-----------:|:----------:|  
