@@ -13,6 +13,21 @@
 
 * [First Steps](https://github.com/billyboy35/WebErpMesv2/wiki/First-Step)
 
+https://github.com/SMEWebify/WebErpMesv2/assets/75578469/8e2dff79-5ddf-4c56-b5e2-b845f7e91158
+
+
+https://github.com/SMEWebify/WebErpMesv2/assets/75578469/f9e8e8b2-e492-4bd3-9ebc-b90b20267962
+
+
+
+https://github.com/SMEWebify/WebErpMesv2/assets/75578469/f6804d4c-4fb2-455c-aaa3-b07bbe883faf
+
+
+
+
+https://github.com/SMEWebify/WebErpMesv2/assets/75578469/6ed63bf6-c08b-477f-8147-f91aeeb3d922
+
+
 
 | Page               | Secondary Features          | Settings             |
 |--------------------| ----------------------------| ---------------------|
