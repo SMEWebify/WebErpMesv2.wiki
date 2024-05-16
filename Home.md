@@ -33,9 +33,10 @@ https://github.com/SMEWebify/WebErpMesv2/assets/75578469/6ed63bf6-c08b-477f-8147
 |--------------------| ----------------------------| ---------------------|
 | [Dashboard](https://github.com/SMEWebify/WebErpMesv2/wiki/Dashboard)           | Printed document            | [Methods](https://github.com/SMEWebify/WebErpMesv2/wiki/Methods)              |
 | [Companies](https://github.com/SMEWebify/WebErpMesv2/wiki/Companies)          |                             | [Accounting](https://github.com/billyboy35/WebErpMesv2/wiki/Accounting)           |
-| [Products](https://github.com/SMEWebify/WebErpMesv2/wiki/Products)           | Quality                     | Users                |
+| [Products](https://github.com/SMEWebify/WebErpMesv2/wiki/Products)           | [Quality](https://github.com/SMEWebify/WebErpMesv2/wiki/Quality)                     | Users                |
 | [Leads](https://github.com/SMEWebify/WebErpMesv2/wiki/Leads)              |                             | Human resources     |
-| Quote              | Quote to Order Transfer     | [Factory](https://github.com/billyboy35/WebErpMesv2/wiki/Factory-(settings))        |
+| [Opportunities](https://github.com/SMEWebify/WebErpMesv2/wiki/Opportunities)              | Opportunities to quote                    |     |
+| [Quote](https://github.com/SMEWebify/WebErpMesv2/wiki/Quote)              | Quote to Order Transfer     | [Factory](https://github.com/billyboy35/WebErpMesv2/wiki/Factory-(settings))        |
 | Order              | Order to Delevery note Tr*  | [Profile](https://github.com/SMEWebify/WebErpMesv2/wiki/Profile)             |
 | Task               |                             |
 | Delivery note      | Delevery  to Invoice Tr*    |
@@ -45,3 +46,4 @@ https://github.com/SMEWebify/WebErpMesv2/assets/75578469/6ed63bf6-c08b-477f-8147
 | Purchase order     |                             |   
 | Purchase Receipt   |                             |
 | Purchase Invoices  |                             | [API](https://github.com/SMEWebify/WebErpMesv2/wiki/API)
+| [Product](https://github.com/SMEWebify/WebErpMesv2/wiki/Product)  |  [Stock](https://github.com/SMEWebify/WebErpMesv2/wiki/Stock)                            | 
