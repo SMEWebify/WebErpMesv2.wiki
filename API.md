@@ -186,127 +186,82 @@
 }
 ```
 
-### URL : api/gantt/data
+### URL : /api/gantt/order/4
 ```json
 {
-   "data":[
-      {
-         "id":16,
-         "text":"OR-15",
-         "duration":0,
-         "progress":0,
-         "end_date":"2024-03-18",
-         "parent":0
+  "data": [
+    {
+      "id": "order_line_4",
+      "label": "#TEST",
+      "resource": "Order Line",
+      "start_date": {
+        "date": "2024-08-11 13:58:27.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
       },
-      {
-         "id":11,
-         "text":"N-STOCK-12-03-24",
-         "duration":0,
-         "progress":0,
-         "end_date":"2024-03-19",
-         "parent":0
+      "end_date": {
+        "date": "2024-08-24 00:00:00.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
       },
-      {
-         "id":12,
-         "text":"INT-STOCK-12-03-24",
-         "duration":0,
-         "progress":0,
-         "end_date":"2024-03-19",
-         "parent":0
+      "duration": null,
+      "progress": 14.2857142857143,
+      "dependencies": null
+    },
+    {
+      "id": 19,
+      "label": "#19 - Study",
+      "resource": null,
+      "start_date": {
+        "date": "2024-07-29 05:00:00.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
       },
-      {
-         "id":13,
-         "text":"INT-STOCK-12-03-24",
-         "duration":0,
-         "progress":0,
-         "end_date":"2024-03-19",
-         "parent":0
+      "end_date": {
+        "date": "2024-07-29 06:00:00.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
       },
-      {
-         "id":14,
-         "text":"INT-STOCK-12-03-24",
-         "duration":0,
-         "progress":0,
-         "end_date":"2024-03-19",
-         "parent":0
+      "duration": 1,
+      "progress": 125,
+      "dependencies": "order_line_4"
+    },
+    {
+      "id": 20,
+      "label": "#20 - laser",
+      "resource": null,
+      "start_date": {
+        "date": "2024-07-29 06:00:00.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
       },
-      {
-         "id":"l_20",
-         "text":"PLATINE Platine",
-         "duration":0,
-         "progress":0,
-         "end_date":null,
-         "parent":14
+      "end_date": {
+        "date": "2024-08-14 11:00:00.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
       },
-      {
-         "id":"l_24",
-         "text":" Test",
-         "duration":0,
-         "progress":0,
-         "end_date":"2024-03-18",
-         "parent":16
+      "duration": 101,
+      "progress": 0,
+      "dependencies": 19
+    },
+    {
+      "id": 21,
+      "label": "#21 - Bend",
+      "resource": null,
+      "start_date": {
+        "date": "2024-08-14 11:00:00.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
       },
-      {
-         "id":"l_29",
-         "text":" 10",
-         "duration":0,
-         "progress":0,
-         "end_date":"2024-03-18",
-         "parent":16
+      "end_date": {
+        "date": "2024-08-23 17:00:00.000000",
+        "timezone_type": 3,
+        "timezone": "UTC"
       },
-      {
-         "id":"l_19",
-         "text":"PLATINE Platine",
-         "duration":0,
-         "progress":0,
-         "end_date":"2024-03-19",
-         "parent":13
-      }
-   ]
-}
-```
-
-### URL : api/tasks/ (list)
-### URL : api/tasks/2
-
-
-```json
-{
-   "data":{
-      "id":4,
-      "label":"Study",
-      "ordre":1,
-      "quote_lines_id":null,
-      "order_lines_id":3,
-      "products_id":null,
-      "sub_assembly_id":null,
-      "methods_services_id":1,
-      "setting_time":"0.001",
-      "unit_time":"0.001",
-      "remaining_time":null,
-      "status_id":4,
-      "type":1,
-      "delay":null,
-      "qty":1,
-      "qty_init":1,
-      "qty_aviable":null,
-      "unit_cost":"0.001",
-      "unit_price":"0.001",
-      "methods_units_id":0,
-      "x_size":null,
-      "y_size":null,
-      "z_size":null,
-      "x_oversize":null,
-      "y_oversize":null,
-      "z_oversize":null,
-      "diameter":null,
-      "diameter_oversize":null,
-      "to_schedule":null,
-      "end_date":"2023-12-06 15:59:45",
-      "not_recalculate":0,
-      "material":null,
-      "thickness":null,
-      "weight":null
-   }
+      "duration": 61,
+      "progress": 0,
+      "dependencies": 20
+    }
+  ]
 }
 ```
