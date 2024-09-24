@@ -30,32 +30,26 @@
 
 > `php artisan optimize`
 
-### 7. (Optional) Compiling assets ([docs](https://laravel.com/docs/master/mix#running-mix))
-
-> `npm run production`
-
-### 8. (Optional) Generate the encryption keys Laravel Passport needs ([docs](https://laravel.com/docs/master/passport#deploying-passport))
-
-> `php artisan passport:keys`
-
-### 9. (Optional) Start Laravel task scheduler by adding the following Cron entry ([docs](https://laravel.com/docs/master/scheduling#introduction))
-
-> `* * * * * cd /path-to-your-project && php artisan schedule:run >> /dev/null 2>&1`
-
-### 10. ((Optional) Install, config and start the Supervisor ([docs](https://laravel.com/docs/master/queues#supervisor-configuration))
-
-
-### 11. ((Optional) Create a symbolic link from public/storage to storage/app/public ([docs](https://laravel.com/docs/master/filesystem#the-public-disk))
+### 7. (Optional) Create a symbolic link from public/storage to storage/app/public ([docs](https://laravel.com/docs/master/filesystem#the-public-disk))
 
 > `php artisan storage:link`
 
-### 12. Run admin Seeder
+### 8. Run admin Seeder
 > `
 php artisan db:seed --class=PermissionTableSeeder`
 > `
 php artisan db:seed --class=CreateAdminUserSeeder`
 
+### note, [WebErpMesv2](https://github.com/SMEWebify/WebErpMesv2) requires the use of the php soap extension : 
 
+Linux : 
+> `sudo apt-get install php-soap
+sudo systemctl restart apache2`
+
+Window :
+> `Enable the SOAP extension in the php.ini file.
+Open this file and uncomment the following line (remove the semicolon ; at the beginning of the line)
+;extension=soap`
 
 ***
 
