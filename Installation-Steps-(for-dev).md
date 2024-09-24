@@ -72,9 +72,18 @@ php artisan db:seed --class=PermissionTableSeeder
 ```
 
 ***
+### note, [WebErpMesv2](https://github.com/SMEWebify/WebErpMesv2) requires the use of the php soap extension : 
 
+Linux : 
+> `sudo apt-get install php-soap
+sudo systemctl restart apache2`
 
+Window :
+> `Enable the SOAP extension in the php.ini file.
+Open this file and uncomment the following line (remove the semicolon ; at the beginning of the line)
+;extension=soap`
 
+***
 And we're all good to go!
 
 Start up a local development server with `php artisan serve` And, visit [http://localhost:8000/](http://localhost:8000/).
