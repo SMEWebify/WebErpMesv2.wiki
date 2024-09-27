@@ -72,16 +72,30 @@ php artisan db:seed --class=PermissionTableSeeder
 ```
 
 ***
-### note, [WebErpMesv2](https://github.com/SMEWebify/WebErpMesv2) requires the use of the php soap extension : 
+### note, [WebErpMesv2](https://github.com/SMEWebify/WebErpMesv2) requires the use of the php soap & ldap extension : 
 
 Linux : 
-> `sudo apt-get install php-soap
-sudo systemctl restart apache2`
+
+`sudo apt-get update`
+
+`sudo apt-get install php-soap`
+
+`sudo apt-get install php-ldap`
+
+`sudo systemctl restart apache2`
+
 
 Window :
-> `Enable the SOAP extension in the php.ini file.
+Enable the SOAP extension in the php.ini file.
 Open this file and uncomment the following line (remove the semicolon ; at the beginning of the line)
-;extension=soap`
+
+`;extension=soap`
+
+`;extension=ldap`
+
+
+
+
 
 ***
 And we're all good to go!
