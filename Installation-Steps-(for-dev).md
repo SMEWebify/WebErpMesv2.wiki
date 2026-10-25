@@ -1,103 +1,96 @@
+## Requirements
 
-## Installation Steps
+| | |
+|---|---|
+| PHP | **8.4** or later, with the usual Laravel extensions (`mbstring`, `xml`, `curl`, `pdo_mysql`, `bcmath`, `intl`, `gd`, `fileinfo`) plus `zip`, `soap`, and `ldap` if you sign users in through an LDAP directory |
+| Composer | 2.x |
+| Node.js | 20 or later (front end built with Vite and React) |
+| Database | MySQL 8 / MariaDB |
+| Redis | recommended for cache, sessions and queues |
 
-### 1. Clone GitHub repo for this project locally
+> [!TIP]
+> `php artisan wem:diagnostics` checks the environment (PHP version, extensions, `APP_KEY`,
+> writable folders, Redis, database, broadcasting) and tells you what is missing.
 
-Find a location on your computer where you want to store the project
-_**Note: ** Make sure you have git installed locally on your computer first_
+## Option 1 — Docker
 
 ```bash
-git clone SMEWebify/WebErpMesv2
+git clone https://github.com/SMEWebify/WebErpMesv2.git
+cd WebErpMesv2
+docker compose up --build
 ```
 
-### 2. Install Composer Dependencies
+Then open http://localhost:45060.
 
-Whenever you clone a new Laravel project you must now install all of the project dependencies. This is what actually installs Laravel itself, among other necessary packages to get started.  So to install all this source code we run composer with the following command.
+## Option 2 — Local install
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/SMEWebify/WebErpMesv2.git
+cd WebErpMesv2
+cp .env.example .env
+```
+
+### 2. Install the dependencies
 
 ```bash
 composer install
-```
-
-### 3. Install NPM Dependencies
-This will install Vue.js, Bootstrap.css, Lodash, and Laravel Mix.
-
-```bash
 npm install
 ```
 
-### 4. Configure your .env file
+### 3. Configure `.env`
 
-Next make sure to create a new database and add your database credentials to your .env file:
+Create an empty database, then set at least:
 
-```
-DB_HOST=localhost
-DB_DATABASE=like wem
-DB_USERNAME= like root
-DB_PASSWORD= like as you want
-```
-
-You will also want to update your website URL inside of the `APP_URL` variable inside the .env file:
-
-```
+```ini
 APP_URL=http://localhost:8000
+DB_DATABASE=wem
+DB_USERNAME=root
+DB_PASSWORD=
 ```
 
-### 5. Generate an app encryption key
-Laravel requires you to have an app encryption key which is generally randomly generated and stored in your .env file. 
+Redis (`REDIS_HOST`…), mail (`MAIL_*`) and the optional modules (LDAP, AI, e-invoicing
+platform…) are described in the comments of `.env.example`.
+
+### 4. Generate the key, create the tables and the demo data
 
 ```bash
 php artisan key:generate
+php artisan migrate --seed
 ```
 
-### 6. Migrate the database
+`--seed` creates the permissions, the **Admin** role, the methods reference data and an
+administrator account:
+
+- e-mail `contact@wem-project.org`
+- password `password` — **change it** on any instance reachable from a network.
+
+### 5. Run
 
 ```bash
-php artisan migrate
+npm run dev          # Vite dev server (keep it running)
+php artisan serve    # http://localhost:8000
+php artisan queue:work   # status updates, notifications, e-mails
 ```
 
-### 7. Run The Seeder
+Sign in, then follow the **Setting up your instance** guide (see [Home](Home)): company,
+default VAT and unit, task workflow statuses, revenue target.
 
-Lastly, we can install WEM. You can do this either with or without dummy data.
+> [!WARNING]
+> Without a **default VAT** and a **default unit**, no line can be added to a quote, order
+> or purchase order.
 
-To creer des données WEMwithout dummy simply run
+## Tests
 
 ```bash
-php artisan db:seed
-```
-or to have a full admin user :
-
-```bash
-php artisan db:seed --class=PermissionTableSeeder
- php artisan db:seed --class=CreateAdminUserSeeder
+php artisan test     # PHPUnit (back end)
+npm test             # Vitest (front end)
 ```
 
-***
-### note, [WebErpMesv2](https://github.com/SMEWebify/WebErpMesv2) requires the use of the php soap & ldap extension : 
+## Writing or updating a user guide
 
-Linux : 
-
-`sudo apt-get update`
-
-`sudo apt-get install php-soap`
-
-`sudo apt-get install php-ldap`
-
-`sudo systemctl restart apache2`
-
-
-Window :
-Enable the SOAP extension in the php.ini file.
-Open this file and uncomment the following line (remove the semicolon ; at the beginning of the line)
-
-`;extension=soap`
-
-`;extension=ldap`
-
-
-
-
-
-***
-And we're all good to go!
-
-Start up a local development server with `php artisan serve` And, visit [http://localhost:8000/](http://localhost:8000/).
+Guides live in `resources/guides/<slug>/` (`guide.md`, optional `guide.en.md`, screenshots
+in `img/`) and are shown by the application in its **Guides** menu. Screenshots are taken
+with the Playwright scenarios of `tools/training/scenarios/`, run against a **local**
+instance, and `tools/training/export-wiki.mjs` publishes them to this wiki.

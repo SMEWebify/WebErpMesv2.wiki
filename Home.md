@@ -1,46 +1,72 @@
-![image](https://github.com/SMEWebify/WebErpMesv2/assets/75578469/0b936a12-5e01-4f21-b72c-3479012b1513)
+# ΣEM — ERP/MES for sheet metal and industrial mechanics
 
-***
+ΣEM covers the whole job cycle of a sheet metal, machining or mould shop: CRM, quotes with
+routings, orders, production tracking, purchasing, delivery notes, invoicing and
+accounting export, quality, stock and HR. Open source, LGPL-3.0-or-later.
 
-* To use and start the application (for dev), go to the project [wiki page installation](https://github.com/billyboy35/WebErpMesv2/wiki/Installation-Steps-(for-dev))
+- **Repository**: [SMEWebify/WebErpMesv2](https://github.com/SMEWebify/WebErpMesv2) —
+  [README (English)](https://github.com/SMEWebify/WebErpMesv2/blob/WEM-2.0/README.md) ·
+  [README (Français)](https://github.com/SMEWebify/WebErpMesv2/blob/WEM-2.0/docs/README.fr.md)
+- **Releases**: [release notes](https://github.com/SMEWebify/WebErpMesv2/releases)
 
-* To use and start the application (for production), go to the project [wiki page installation](https://github.com/billyboy35/WebErpMesv2/wiki/Installation-Steps-(for-production))
+## Install
 
-***
+| | |
+|---|---|
+| [Installation (development)](Installation-Steps-(for-dev)) | Local install, Docker, tests |
+| [Installation (production)](Installation-Steps-(for-production)) | Server setup, queue worker, scheduler, backups, updates |
 
-* [First Steps](https://github.com/billyboy35/WebErpMesv2/wiki/First-Step)
+After the install, follow the **Setting up your instance** guide below before the first quote.
 
-https://github.com/SMEWebify/WebErpMesv2/assets/75578469/8e2dff79-5ddf-4c56-b5e2-b845f7e91158
+## Guides
 
+Step-by-step guides with screenshots, written from the application itself. They are also
+available inside the application (**Guides** menu), in the user's language.
 
-https://github.com/SMEWebify/WebErpMesv2/assets/75578469/f9e8e8b2-e492-4bd3-9ebc-b90b20267962
+<!-- guides:start -->
+### User guides
 
+**Setup**
 
+- [Setting up your instance](Setting-up-your-instance)
+- [Methods, the workshop dictionary](Methods-the-workshop-dictionary)
 
-https://github.com/SMEWebify/WebErpMesv2/assets/75578469/f6804d4c-4fb2-455c-aaa3-b07bbe883faf
+**Sales**
 
+- [From prospect to invoice](From-prospect-to-invoice)
+- [Invoice and get paid](Invoice-and-get-paid)
 
+**Purchasing**
 
+- [From request for quotation to supplier invoice](From-request-for-quotation-to-supplier-invoice)
 
-https://github.com/SMEWebify/WebErpMesv2/assets/75578469/6ed63bf6-c08b-477f-8147-f91aeeb3d922
+**Production**
 
+- [Workshop and production](Workshop-and-production)
 
+### Guides utilisateur (FR)
 
-| Page               | Secondary Features          | Settings             |
-|--------------------| ----------------------------| ---------------------|
-| [Dashboard](https://github.com/SMEWebify/WebErpMesv2/wiki/Dashboard)           | Printed document            | [Methods](https://github.com/SMEWebify/WebErpMesv2/wiki/Methods)              |
-| [Companies](https://github.com/SMEWebify/WebErpMesv2/wiki/Companies)          |                             | [Accounting](https://github.com/billyboy35/WebErpMesv2/wiki/Accounting)           |
-| [Products](https://github.com/SMEWebify/WebErpMesv2/wiki/Products)           | [Quality](https://github.com/SMEWebify/WebErpMesv2/wiki/Quality)                     | Users                |
-| [Leads](https://github.com/SMEWebify/WebErpMesv2/wiki/Leads)              |                             | Human resources     |
-| [Opportunities](https://github.com/SMEWebify/WebErpMesv2/wiki/Opportunities)              | Opportunities to quote                    |     |
-| [Quote](https://github.com/SMEWebify/WebErpMesv2/wiki/Quote)              | Quote to Order Transfer     | [Factory](https://github.com/billyboy35/WebErpMesv2/wiki/Factory-(settings))        |
-| Order              | Order to Delevery note Tr*  | [Profile](https://github.com/SMEWebify/WebErpMesv2/wiki/Profile)             |
-| Task               |                             |
-| Delivery note      | Delevery  to Invoice Tr*    |
-| Invoices           |                             |   
-| Purchase Request   | Purchase Req to Pur quote Tr* |
-| Purchase quotation | Pur quote to Pur Order Tr*  | 
-| Purchase order     |                             |   
-| Purchase Receipt   |                             |
-| Purchase Invoices  |                             | [API](https://github.com/SMEWebify/WebErpMesv2/wiki/API)
-| [Product](https://github.com/SMEWebify/WebErpMesv2/wiki/Product)  |  [Stock](https://github.com/SMEWebify/WebErpMesv2/wiki/Stock)                            | 
+**Paramétrage**
+
+- [Mettre en route son instance](Mettre-en-route-son-instance-(FR))
+- [Les Méthodes, le dictionnaire de l'atelier](Les-Méthodes-le-dictionnaire-de-latelier-(FR))
+
+**Ventes**
+
+- [Du prospect à la facture](Du-prospect-à-la-facture-(FR))
+- [Facturer et encaisser](Facturer-et-encaisser-(FR))
+
+**Achats**
+
+- [De la demande de prix à la facture fournisseur](De-la-demande-de-prix-à-la-facture-fournisseur-(FR))
+
+**Production**
+
+- [Atelier et production](Atelier-et-production-(FR))
+<!-- guides:end -->
+
+## Reference
+
+- [REST API](API)
+- [Contributing](https://github.com/SMEWebify/WebErpMesv2/blob/WEM-2.0/CONTRIBUTING.md) ·
+  [Issues](https://github.com/SMEWebify/WebErpMesv2/issues)

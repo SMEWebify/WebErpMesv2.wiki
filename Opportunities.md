@@ -1,6 +1,0 @@
-![1715887186404](https://github.com/SMEWebify/WebErpMesv2/assets/75578469/bcbf97c6-3744-4858-b5ba-31522d1d85cc)
-![1715887200189](https://github.com/SMEWebify/WebErpMesv2/assets/75578469/e21ec46a-37df-4e87-9301-4a11edb05b3a)
-![1715887217289](https://github.com/SMEWebify/WebErpMesv2/assets/75578469/7d2adf0e-3a38-4d81-adea-8600809faff3)
-![1715887233326](https://github.com/SMEWebify/WebErpMesv2/assets/75578469/b7e347e5-bcd7-48c5-b77f-f594ef14d641)
-![1715887246462](https://github.com/SMEWebify/WebErpMesv2/assets/75578469/dac10632-0a57-489f-91f9-9032c91f65f5)
-![1715887254049](https://github.com/SMEWebify/WebErpMesv2/assets/75578469/c9ee07a1-3598-4466-8372-646828cba7da)

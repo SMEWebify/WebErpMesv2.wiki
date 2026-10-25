@@ -1,73 +1,114 @@
-## Installation Steps
+Production checklist for a ΣEM instance. Start from a working install (see
+[Installation (development)](Installation-Steps-(for-dev)) for the requirements).
 
-### 1.  Apply changes to .env file:
+## 1. Environment
 
-> `APP_ENV=production`
+```ini
+APP_ENV=production
+APP_DEBUG=false
+APP_URL=https://erp.example.com
+QUEUE_CONNECTION=redis      # or database
+```
 
-> `APP_DEBUG=false`
+Configure the mail server (`MAIL_*`, or later from **Your company › Email settings**) before
+creating users: new accounts must verify their e-mail address.
 
-### 2.  Make sure that you are optimizing Composer's class autoloader map (docs):
+## 2. Install
 
->  `composer dump-autoload --optimize`
+```bash
+composer install --no-dev --optimize-autoloader
+npm ci && npm run build
+php artisan key:generate          # first install only
+php artisan migrate --force
+php artisan db:seed --class=PermissionTableSeeder    # first install only
+php artisan db:seed --class=CreateAdminUserSeeder    # first install only
+php artisan storage:link
+```
 
-> or along install: `composer install --optimize-autoloader --no-dev`
+`CreateAdminUserSeeder` creates `contact@wem-project.org` / `password`: **change the e-mail
+and the password immediately.**
 
-> or during update: `composer update --optimize-autoloader`
+## 3. Caches
 
-### 3.  Optimizing Configuration Loading:
+```bash
+php artisan config:cache
+php artisan view:cache
+```
 
-> `php artisan config:cache`
+> [!CAUTION]
+> **Never run `php artisan route:cache`**, nor `php artisan optimize` (which caches the
+> routes too). Localised routes (`/fr/…`, `/en/…`) are resolved at runtime: a route cache
+> freezes them on a single language and every other URL returns a 404.
+> If it happened, run `php artisan route:clear`.
 
-### 4. Optimizing Route Loading
+## 4. Queue worker
 
-> `php artisan route:cache`
+Status updates, notifications and e-mails go through the queue: a worker must run
+permanently.
 
-### 5. Compile all of the application's Blade templates:
+**Linux (Supervisor)** — `/etc/supervisor/conf.d/wem-worker.conf`:
 
-> `php artisan view:cache`
+```ini
+[program:wem-worker]
+command=php /var/www/html/artisan queue:work --sleep=3 --tries=3 --max-time=3600
+autostart=true
+autorestart=true
+numprocs=2
+```
 
-### 6. Cache the framework bootstrap files:
+**Windows**: run the same command as a service (for example with NSSM).
 
-> `php artisan optimize`
+Check regularly that `php artisan queue:failed` is empty: a failed job is a feature that
+silently stopped working.
 
-### 7. (Optional) Create a symbolic link from public/storage to storage/app/public ([docs](https://laravel.com/docs/master/filesystem#the-public-disk))
+## 5. Scheduler
 
-> `php artisan storage:link`
+Backups, e-invoicing synchronisation, GDPR purge and automatic e-mail reports are scheduled
+tasks. Run the scheduler every minute:
 
-### 8. Run admin Seeder
-> `
-php artisan db:seed --class=PermissionTableSeeder`
-> `
-php artisan db:seed --class=CreateAdminUserSeeder`
+**Linux (cron)**:
 
-### note, [WebErpMesv2](https://github.com/SMEWebify/WebErpMesv2) requires the use of the php soap extension : 
+```
+* * * * * php /var/www/html/artisan schedule:run >> /dev/null 2>&1
+```
 
-Linux : 
+**Windows**: a Task Scheduler task running `php artisan schedule:run` every minute.
 
-`sudo apt-get update`
+## 6. Backups
 
-`sudo apt-get install php-soap`
+Backups use `spatie/laravel-backup` (database + `storage/app`), scheduled every night once the
+scheduler runs. Set `BACKUP_NOTIFICATION_EMAIL` to be alerted when the last backup is too old.
 
-`sudo apt-get install php-ldap`
+```bash
+php artisan backup:run      # immediate backup
+php artisan backup:list     # list the backups
+```
 
-`sudo systemctl restart apache2`
+> [!IMPORTANT]
+> Test a restore at least once on a copy: a backup that was never restored is not a backup.
 
+## 7. Updating an instance
 
-Window :
-Enable the SOAP extension in the php.ini file.
-Open this file and uncomment the following line (remove the semicolon ; at the beginning of the line)
+```bash
+php artisan down
+php artisan backup:run
+git pull
+composer install --no-dev --optimize-autoloader
+npm ci && npm run build
+php artisan migrate --pretend     # read the SQL first
+php artisan migrate --force
+php artisan optimize:clear
+php artisan config:cache
+php artisan view:cache
+php artisan queue:restart         # workers reload the new code
+php artisan up
+```
 
-`;extension=soap`
+Read the release notes before updating: some releases need a one-off command after the
+migration. Upgrading from 2.x to **3.0** (AdminLTE 4): see
+[docs/upgrade-3.0.md](https://github.com/SMEWebify/WebErpMesv2/blob/WEM-2.0/docs/upgrade-3.0.md).
 
-`;extension=ldap`
+## Monitoring
 
-
-***
-
-### Laravel deployment [docs](https://laravel.com/docs/master/deployment)
-
-
-***
-
-
-[Source](https://stackoverflow.com/questions/59663762/laravel-what-steps-should-one-take-to-make-a-laravel-app-ready-for-production)
+`php artisan wem:diagnostics` checks the environment. Laravel Pulse (`/pulse`) shows slow
+requests, queues and exceptions.
