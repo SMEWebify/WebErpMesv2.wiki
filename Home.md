@@ -30,6 +30,8 @@ available inside the application (**Guides** menu), in the user's language.
 
 - [Setting up your instance](Setting-up-your-instance)
 - [Methods, the workshop dictionary](Methods-the-workshop-dictionary)
+- [Accounting — setup and link with the accountant](Accounting-—-setup-and-link-with-the-accountant)
+- [Time, shifts and leave](Time-shifts-and-leave)
 
 **Sales**
 
@@ -43,6 +45,12 @@ available inside the application (**Guides** menu), in the user's language.
 **Production**
 
 - [Workshop and production](Workshop-and-production)
+- [Maintenance (CMMS)](Maintenance-(CMMS))
+
+**Quality**
+
+- [Quality — non-conformities and inspection](Quality-—-non-conformities-and-inspection)
+- [Occupational health and safety](Occupational-health-and-safety)
 
 ### Guides utilisateur (FR)
 
@@ -50,6 +58,8 @@ available inside the application (**Guides** menu), in the user's language.
 
 - [Mettre en route son instance](Mettre-en-route-son-instance-(FR))
 - [Les Méthodes, le dictionnaire de l'atelier](Les-Méthodes-le-dictionnaire-de-latelier-(FR))
+- [Comptabilité — paramétrage et lien avec l'expert-comptable](Comptabilité-—-paramétrage-et-lien-avec-lexpert-comptable-(FR))
+- [Temps, horaires et congés](Temps-horaires-et-congés-(FR))
 
 **Ventes**
 
@@ -63,6 +73,12 @@ available inside the application (**Guides** menu), in the user's language.
 **Production**
 
 - [Atelier et production](Atelier-et-production-(FR))
+- [Maintenance (GMAO)](Maintenance-(GMAO)-(FR))
+
+**Qualité**
+
+- [Qualité — non-conformités et contrôle](Qualité-—-non-conformités-et-contrôle-(FR))
+- [Risques et santé au travail](Risques-et-santé-au-travail-(FR))
 <!-- guides:end -->
 
 ## Reference
