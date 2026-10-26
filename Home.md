@@ -51,6 +51,10 @@ available inside the application (**Guides** menu), in the user's language.
 
 - [Human resources — employee record and expense reports](Human-resources-—-employee-record-and-expense-reports)
 
+**Items**
+
+- [Items and stock](Items-and-stock)
+
 **Quality**
 
 - [Quality — non-conformities and inspection](Quality-—-non-conformities-and-inspection)
@@ -78,6 +82,10 @@ available inside the application (**Guides** menu), in the user's language.
 
 - [Atelier et production](Atelier-et-production-(FR))
 - [Maintenance (GMAO)](Maintenance-(GMAO)-(FR))
+
+**Articles**
+
+- [Articles et stock](Articles-et-stock-(FR))
 
 **Qualité**
 
