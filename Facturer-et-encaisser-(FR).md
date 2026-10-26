@@ -1,4 +1,4 @@
-*⏱ 15 min · mis à jour le 2026-10-25 · [English version](Invoice-and-get-paid)*
+*⏱ 15 min · mis à jour le 2026-10-26 · [English version](Invoice-and-get-paid)*
 
 **De la facture brouillon au paiement — émettre, envoyer, enregistrer les règlements, relancer les impayés, faire un avoir et transmettre les écritures au comptable.**
 
@@ -41,7 +41,8 @@ Pour facturer un élément non commandé (frais de port, frais de dossier), remp
 ![Ajouter une ligne](images/facturation/02-brouillon-ajout-ligne.png)
 
 Onglet « Facture info » : vérifiez le client, l'adresse, le contact et la **date
-d'échéance** (30 jours par défaut), puis « Mettre à jours ».
+d'échéance** (calculée depuis la condition de paiement de la commande), puis « Mettre à
+jours ».
 
 ![Date d'échéance](images/facturation/03-brouillon-echeance.png)
 

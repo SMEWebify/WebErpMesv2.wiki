@@ -1,4 +1,4 @@
-*⏱ 15 min · updated 2026-10-25 · [Version française](Facturer-et-encaisser-(FR))*
+*⏱ 15 min · updated 2026-10-26 · [Version française](Facturer-et-encaisser-(FR))*
 
 **From draft invoice to payment — issue, send, record payments, chase unpaid invoices, make a credit note and pass the entries on to your accountant.**
 
@@ -44,7 +44,7 @@ To invoice something that was not ordered (shipping costs, handling fees), fill 
 ![Add a line](images/facturation/02-brouillon-ajout-ligne.png)
 
 "Invoice info" tab: check the customer, the address, the contact and the **due
-date** (30 days by default), then "Update".
+date** (computed from the order's payment terms), then "Update".
 
 ![Due date](images/facturation/03-brouillon-echeance.png)
 

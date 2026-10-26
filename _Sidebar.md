@@ -26,6 +26,10 @@
 - [Workshop and production](Workshop-and-production)
 - [Maintenance (CMMS)](Maintenance-(CMMS))
 
+**Human resources**
+
+- [Human resources — employee record and expense reports](Human-resources-—-employee-record-and-expense-reports)
+
 **Quality**
 
 - [Quality — non-conformities and inspection](Quality-—-non-conformities-and-inspection)
@@ -57,6 +61,10 @@
 
 - [Qualité — non-conformités et contrôle](Qualité-—-non-conformités-et-contrôle-(FR))
 - [Risques et santé au travail](Risques-et-santé-au-travail-(FR))
+
+**Ressources humaines**
+
+- [Ressources humaines — fiche salarié et notes de frais](Ressources-humaines-—-fiche-salarié-et-notes-de-frais-(FR))
 
 **Reference**
 - [API](API)
