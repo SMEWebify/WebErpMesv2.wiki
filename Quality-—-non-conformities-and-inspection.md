@@ -1,9 +1,10 @@
-*⏱ 25 min · updated 2026-10-26 · [Version française](Qualité-—-non-conformités-et-contrôle-(FR))*
+*⏱ 30 min · updated 2026-10-31 · [Version française](Qualité-—-non-conformités-et-contrôle-(FR))*
 
-**The Quality module day to day — defect reference lists, measuring devices and calibration, non-conformities, corrective actions, derogations, control plans and first article report, internal audits and customer returns.**
+**The Quality module day to day — defect reference lists, measuring devices and calibration, non-conformities, corrective actions, derogations with customer approval, change history, receipt document review, control plans and first article report, internal audits and customer returns.**
 
 **Goal**: handle a defect from start to finish (report, analysis, corrective action,
-possible derogation, closing) and keep track of the workshop's inspection equipment.
+derogation accepted by the customer, closing) and keep track of the workshop's inspection
+equipment.
 
 > [!TIP]
 > Screenshots show the French interface; button names are given as they appear in the English interface.
@@ -12,24 +13,31 @@ possible derogation, closing) and keep track of the workshop's inspection equipm
 workshop.
 
 **Example used**: a batch of 12 brackets comes out of the press brake at 92° instead of
-90°. The back gauge moved during a tool change.
+90°. The back gauge moved during a tool change. The customer accepts 7 parts at 91.5°, the
+other 5 are reworked.
 
 ## Before you start
 
 - The **Quality** menu appears with the **quality-menu** permission. Internal audits
   require **audit-menu**, customer returns **returns-menu**.
+- Setting a derogation to "Validate" requires **quality-derogation-validate** (Admin role
+  by default).
+- The receipt document review requires **reception-document-check**.
 - To balloon and approve control plans: **inspection-plans-edit** and
   **inspection-plans-approve**.
 - **Services** (bending, laser…) come from Methods (see the guide "Methods").
+- Electronic signature of derogations is only offered once the **Integrations → Electronic
+  signature** screen is configured.
 
 ## Overview
 
-**1.** Settings → **2.** Measuring devices → **3.** Non-conformity → **4.** Corrective action → **5.** Derogation → **6.** Closing
+**1.** Settings → **2.** Measuring devices → **3.** Non-conformity → **4.** Corrective action → **5.** Derogation → **6.** Customer approval → **7.** Closing
 
 
 The **Quality** menu gathers: **Dashboard** (with measuring devices and settings),
-**Actions**, **Derogations**, **Non-conformities**, **Inspection** (control plans),
-**Process mapping**, **FMEA**, **Internal audits** and **Customer returns**.
+**Actions**, **Derogations**, **Non conformities**, **Receipt document review**,
+**Inspection** (control plans), **Process mapping**, **FMEA**, **Internal audits** and
+**Customer returns**.
 
 ---
 
@@ -80,7 +88,9 @@ Expand a card with **+**, then:
 1. **External ID**: the device's tag, unique.
 2. **Serial number**, also unique.
 3. **Calibration due date**: the date of the next calibration.
-4. **Submit**, after choosing the responsible **Service** and **User** (both required).
+
+Also choose the responsible **Service** and **User** (both required), then click **Submit**
+at the bottom of the form.
 
 ![Devices and alerts](images/qualite/04-appareils-liste.png)
 
@@ -98,7 +108,7 @@ Every morning at 7:30, the person responsible for each device concerned also get
 
 ## 4. Report a non-conformity
 
-Menu **Non-conformities**, **New non-conformity** card at the bottom of the page (click its
+Menu **Non conformities**, **New non-conformity** card at the bottom of the page (click its
 title to expand it).
 
 ![New non-conformity](images/qualite/05-nc-creation.png)
@@ -115,15 +125,17 @@ customer or supplier), the **Service**, the **Customer**, the quantity **Qty** a
 
 ![Non-conformities list](images/qualite/06-nc-liste.png)
 
-The list filters by status, type and search. Clicking a row shows the details; the PDF
-button prints the record.
+The list filters by status, type and search. Clicking a row shows the details and the change
+history (section 7); the PDF button prints the record.
 
 **Other ways to create a non-conformity:**
 
 - from the **operation tracking screen** in the workshop, "New non-conformity" button: it
   is linked to the order and the operation;
 - from the **public link of a delivery note**, by the customer;
-- from an **out-of-tolerance measurement** entered during an inspection (section 8).
+- from an **out-of-tolerance measurement** entered during an inspection (section 9);
+- from the **document review** of a goods receipt, when the certificate is not compliant
+  (section 8).
 
 > [!WARNING]
 > In the workshop, the button creates the non-conformity **immediately**, without
@@ -148,7 +160,15 @@ The **Type** switch turned on means **Internal**. Choose the **User** in charge,
 ![Quality actions](images/qualite/08-actions-liste.png)
 
 When the action is done and checked, open it with **Edit** and set its status to
-**Approved**.
+**Validate**.
+
+The **View** button shows the record and, below it, the **Change history**: who changed
+what and when, with the old value struck through and the new one.
+
+![Action history](images/qualite/09-action-historique.png)
+
+1. **Change history**: here the creation, then the change from "In progress" to
+   "Validate".
 
 > [!WARNING]
 > When editing, the three descriptions (problem, cause, action) are required, although
@@ -159,19 +179,117 @@ When the action is done and checked, open it with **Edit** and set its status to
 
 ---
 
-## 6. Request a derogation
+## 6. Get a derogation from the customer
 
-Menu **Derogations**: when the customer may accept out-of-tolerance parts, the derogation
-records the request and its answer.
+A **derogation** records the acceptance of out-of-tolerance parts. An **external**
+derogation commits the customer: it can only be validated once their written approval is
+proven. An **internal** derogation (a decision taken in-house) only requires the decision.
 
-![New derogation](images/qualite/09-derogation-creation.png)
+### 6.1 Create the request
 
-1. **Proposal description**: what you suggest to the customer.
-2. **Customer reply description**.
-3. **Decision description**.
+Menu **Derogations**, **New derogation** card at the bottom of the page.
 
-All four text areas are **required**: write "pending" until the customer answers, then
-complete the derogation with **Edit**. Link it to the non-conformity like an action.
+![New derogation](images/qualite/10-derogation-creation.png)
+
+1. **Type**: switch **turned off** for an **external** (customer) derogation.
+2. **Non-conformity**: the record behind the request. Its customer is carried over.
+3. **Proposal description**: what you suggest to the customer.
+4. **Submit**: the derogation record opens.
+
+Only the problem and proposal descriptions are required: the reply and the decision are
+completed on the record once the customer has answered.
+
+> [!WARNING]
+> The **Type** switch is on by default, which creates an **internal** derogation. For a
+> request to the customer, turn it off, otherwise the customer's approval will never be
+> required.
+
+In the list, the folder button (**Open**) reopens a derogation record.
+
+### 6.2 Enter the customer and their reply
+
+![Derogation record](images/qualite/11-derogation-fiche.png)
+
+1. **Customer**: carried over from the non-conformity, can be changed.
+2. **Customer contact**: the person the request is addressed to. Required for electronic
+   signature (they need an e-mail address).
+3. **Order line**: the parts concerned. Left empty, it is taken from the non-conformity.
+4. **Reply date** of the customer.
+5. **Customer signatory**: name and position of the person who gave the approval.
+
+Fill in the **Customer reply description** and **Decision description** below, then click
+**Update** (at the bottom of the "Customer reply" card).
+
+![What is missing to validate](images/qualite/12-derogation-manque.png)
+
+1. **Validation**: the list of what is still missing to validate. Here, only the written
+   proof of approval remains.
+2. **Electronic approval (DocuSign)**: sends the request to the customer for signature (see
+   6.4). **Document preview** shows the PDF that would be sent.
+
+> [!WARNING]
+> **Delivery blocked**: as long as an **external** derogation is "In Progress" or
+> "Waiting Customer Data", the order line concerned (chosen on the record or taken from the
+> non-conformity) cannot go on a delivery note. The message "Delivery refused: derogation …
+> is waiting for the customer decision" is shown. Validate or cancel the derogation before
+> delivering.
+
+### 6.3 Attach the written approval and validate
+
+The **Documents** card, at the bottom of the record, holds the proof of approval: letter,
+e-mail saved as PDF, signed form…
+
+![Attach the customer approval](images/qualite/13-derogation-documents.png)
+
+1. **Document type**: choose **Customer approval** before dropping the file.
+2. Drag the file into the area, or click to choose it.
+
+Once everything is in place, the **Validation** card says so.
+
+![Set to Validate](images/qualite/14-derogation-valider.png)
+
+1. **Validation**: "Everything is in place".
+2. **Status**: choose **Validate**, then click **Update**.
+
+![Validated derogation](images/qualite/15-derogation-validee.png)
+
+1. The record shows who validated it and when.
+
+> [!WARNING]
+> A file dropped with another type (Photo, Other…) does not count as proof: change its
+> type to **Customer approval** in the file list.
+
+> [!WARNING]
+> A validated derogation is **locked**: only holders of the
+> **quality-derogation-validate** permission can still change it or add a document.
+
+> [!TIP]
+> The **Validate** option is greyed out for users without the permission. If something is
+> missing, validation is refused and the message lists what to complete.
+
+### 6.4 Have the customer sign electronically
+
+If electronic signature is configured, the **Electronic approval (DocuSign)** card offers
+**Send for signature** on an external derogation that is "In Progress" or "Waiting Customer
+Data" and whose contact has an e-mail address.
+
+- The customer receives a DocuSign e-mail with the derogation request to sign; the
+  derogation moves to "Waiting Customer Data".
+- Once signed, the signed PDF and its certificate are filed in **Documents** ("Signed
+  document" type), and the reply, its date and the signatory are filled in if they were
+  empty.
+- **The derogation is never validated automatically**: review it, then set it to
+  **Validate** as in 6.3.
+- **Refresh status** checks DocuSign immediately (otherwise the status updates by itself,
+  through the scheduled task).
+
+> [!WARNING]
+> The request really goes to the customer: check the contact and review the **Document
+> preview** before clicking.
+
+> [!WARNING]
+> If you change the derogation after sending it, the pending request is voided: click
+> **Send the request again** so the customer signs the current version.
 
 ---
 
@@ -179,11 +297,19 @@ complete the derogation with **Edit**. Link it to the non-conformity like an act
 
 Once handled, open the non-conformity with its pencil.
 
-![Closing](images/qualite/10-nc-cloture.png)
+![Closing](images/qualite/16-nc-cloture.png)
 
 1. **Resolved** sets the record to "Resolved" and records the closing date.
 
-![Resolved non-conformity](images/qualite/11-nc-resolue.png)
+![Resolved non-conformity](images/qualite/17-nc-resolue.png)
+
+Clicking the row opens the record details, with its history.
+
+![Non-conformity history](images/qualite/18-nc-historique.png)
+
+1. **Change history**: every change (status, person in charge, failure, quantity…) with its
+   author, date, old and new value. Settings (failures, causes, corrections), measuring
+   devices and FMEA are also tracked.
 
 > [!WARNING]
 > The **Resolved** button closes the window **without saving** other changed fields. If
@@ -197,53 +323,88 @@ Once handled, open the non-conformity with its pencil.
 
 ---
 
-## 8. Control plans and first article
+## 8. Receipt document review
+
+Menu **Receipt document review**: goods receipt lines whose purchase order requires a
+material certificate (EN 10204: 2.1, 2.2, 3.1, 3.2), or for which a certificate was
+received. Quality checks the **paperwork** here, separately from the physical inspection of
+the parts.
+
+![Receipt document review](images/qualite/19-visa-documentaire.png)
+
+1. The filters: **Awaiting review**, **Non-compliant**, **Compliant**, **All reviews**.
+
+The **Certificate** column compares the required and the received certificate (a red
+triangle flags a gap). **Review** opens the review: compliant or non-compliant, with a
+comment, and a supplier non-conformity if needed.
+
+> [!TIP]
+> Entering the received certificate and the review itself are detailed in the
+> **Purchasing** guide. The review does not change stock, and the final decision requires
+> both the physical inspection and the document review to be compliant.
+
+---
+
+## 9. Control plans and first article
 
 Menu **Inspection**: the **Quality plans** screen gathers the items' control plans.
 
-![Quality plans](images/qualite/12-plans-valides.png)
+![Quality plans](images/qualite/20-plans-valides.png)
 
 - **To balloon**: items ordered by a customer that requires a control plan (box on the
   customer record) or set to "Control plan: Always", and that do not have one yet;
 - **Drafts** and **Approved**: plans being ballooned, then approved;
 - **In progress** and **Closed**: inspections carried out on these plans.
 
-The **ballooning tool** shows the item's drawing (the PDF in its documents): draw a
-rectangle around each dimension to check, with its nominal, tolerances and sampling.
+A control plan applies to an item **at a given revision**. The **ballooning tool** shows the
+item's drawing (a PDF in its documents): draw a rectangle around each dimension to check,
+with its nominal, tolerances and sampling. When the drawing contains text, the selected
+dimension is read and pre-filled: always check it.
 
-![Ballooned drawing](images/qualite/13-bulleur.png)
+![Ballooned drawing](images/qualite/21-bulleur.png)
 
 An **approved** plan can no longer be changed: "New version" creates a draft that copies
-its dimensions.
+its dimensions. Approving it makes the former plan obsolete **for the same revision** only.
 
 During production, the **Inspection** tab of the operation tracking screen shows the
-ballooned drawing and a measurement grid. An out-of-tolerance measurement offers to
-**report a non-conformity**, pre-filled. The **Inspect** button of an approved plan starts
-an inspection outside production (goods receipt, audit).
+ballooned drawing and a measurement grid, if the item has an approved plan at the ordered
+revision. The first inspection of an item at a revision is a **first article**: part 1 must
+be measured (a simple warning, production is never blocked). An out-of-tolerance
+measurement offers to **report a non-conformity**, pre-filled. The **Inspect** button of an
+approved plan starts an inspection outside production (goods receipt, audit).
 
 The **first article report** gathers the part identification, material and dimension
-results. It is signed "verified" then "approved", and its PDF is filed in the order's
-documents.
+results. It is signed "verified" then "approved" (which locks it), and its PDF is filed in
+the order's documents (or the item's, if there is no order).
 
-![First article report](images/qualite/14-rapport-fai.png)
+![First article report](images/qualite/22-rapport-fai.png)
 
 > [!TIP]
 > Ballooning will get its own guide.
 
 ---
 
-## 9. Internal audits and customer returns
+## 10. Internal audits and customer returns
 
 **Internal audits**: ISO 9001 planner with annual plans, calendar, processes and checklists
 (clauses 4 to 10, pre-filled). An audit is started from the calendar; its findings (major or
 minor non-conformity, observation, strength) feed the dashboard.
 
-![Internal audits](images/qualite/15-audits.png)
+![Internal audits](images/qualite/23-audits.png)
 
 **Customer returns** (also in the Delivery notes menu): a return is linked to a delivery
 and, if needed, to a non-conformity. Enter the diagnosis, then generate the rework tasks.
 
-![Customer returns](images/qualite/16-retours.png)
+![Customer returns](images/qualite/24-retours.png)
+
+## What next?
+
+- **Deliver** the accepted parts: once the derogation is validated, the line's delivery note
+  is no longer blocked (sales guide).
+- **Measure during production** with the approved control plan, from the operation's
+  Inspection tab.
+- **Review the certificates** of material receipts (Purchasing guide).
+- **Schedule an internal audit** to check that the corrective action holds over time.
 
 ## Frequently asked questions
 
@@ -255,6 +416,24 @@ The three descriptions (problem, cause, action) are required when editing.
 
 **Resolution time stays at 0 days.**
 No non-conformity has been closed with the "Resolved" button.
+
+**I cannot create the delivery note: "derogation … is waiting for the customer decision".**
+An open external derogation targets the line. Complete and validate it (section 6.3), or
+cancel it if the customer refused.
+
+**The "Validate" option is greyed out on the derogation.**
+You do not have the **quality-derogation-validate** permission: ask a manager who has it
+to validate.
+
+**The Validation card still asks for a "Customer approval" document although I uploaded the
+letter.**
+The file was uploaded with another type. In the file list of the Documents card, change its
+type to "Customer approval".
+
+**The "Send for signature" button does not appear.**
+Electronic signature is not configured, the derogation is internal, it is no longer "In
+Progress" or "Waiting Customer Data", or the contact has no e-mail address: the reason is
+shown in the card.
 
 **How do I see which actions answer a non-conformity?**
 The "NC" column of the actions and derogations lists shows the linked record; the

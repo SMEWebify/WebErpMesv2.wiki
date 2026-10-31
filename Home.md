@@ -36,15 +36,19 @@ available inside the application (**Guides** menu), in the user's language.
 **Sales**
 
 - [From prospect to invoice](From-prospect-to-invoice)
+- [Advanced quotes](Advanced-quotes)
+- [Contract review, amendments and order pricing](Contract-review-amendments-and-order-pricing)
 - [Invoice and get paid](Invoice-and-get-paid)
 
 **Purchasing**
 
 - [From request for quotation to supplier invoice](From-request-for-quotation-to-supplier-invoice)
+- [Qualified suppliers](Qualified-suppliers)
 
 **Production**
 
 - [Workshop and production](Workshop-and-production)
+- [Release for production](Release-for-production)
 - [Maintenance (CMMS)](Maintenance-(CMMS))
 
 **Human resources**
@@ -72,15 +76,19 @@ available inside the application (**Guides** menu), in the user's language.
 **Ventes**
 
 - [Du prospect à la facture](Du-prospect-à-la-facture-(FR))
+- [Devis avancé](Devis-avancé-(FR))
+- [Revue de contrat, avenants et prix de la commande](Revue-de-contrat-avenants-et-prix-de-la-commande-(FR))
 - [Facturer et encaisser](Facturer-et-encaisser-(FR))
 
 **Achats**
 
 - [De la demande de prix à la facture fournisseur](De-la-demande-de-prix-à-la-facture-fournisseur-(FR))
+- [Fournisseurs qualifiés](Fournisseurs-qualifiés-(FR))
 
 **Production**
 
 - [Atelier et production](Atelier-et-production-(FR))
+- [Bon pour fabrication](Bon-pour-fabrication-(FR))
 - [Maintenance (GMAO)](Maintenance-(GMAO)-(FR))
 
 **Articles**

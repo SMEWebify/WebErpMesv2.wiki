@@ -1,71 +1,212 @@
-*⏱ 15 min · updated 2026-10-26 · [Version française](Facturer-et-encaisser-(FR))*
+*⏱ 20 min · updated 2026-10-31 · [Version française](Facturer-et-encaisser-(FR))*
 
-**From draft invoice to payment — issue, send, record payments, chase unpaid invoices, make a credit note and pass the entries on to your accountant.**
+**From finished parts to payment — end-of-manufacturing file, delivery note and packing list, invoice, payments, chasing unpaid invoices, credit note and passing the entries on to your accountant.**
 
-**Goal**: turn a draft invoice into an issued invoice, follow its payment until it is
-fully paid, chase it if needed, and pass the entries on to your accountant.
+**Goal**: deliver an order with its packing list, invoice it, follow the payment until it
+is fully paid, chase it if needed, and pass the entries on to your accountant.
 
 > [!TIP]
 > Screenshots show the French interface; button names are given as they appear in the English interface.
 
-**Starting point**: a **draft** invoice, created from a delivery note (see the
-"From prospect to invoice" guide).
+**Starting point**: an **order** whose parts are ready to ship (see the "From prospect to
+invoice" guide for creating the quote and the order).
 
 ## Before you start
 
 - You need the **Invoices** permission. Sending reminders also needs its own
   permission (Admin role by default), and the accounting export needs access to the **Your company** menu.
+- Validating an **end-of-manufacturing file** needs its own permission (Admin role by
+  default). Without it, the "File" menu does not appear on the order.
 - For the electronic invoice (Factur-X) and for sending by e-mail: the **SIREN**, the
   **VAT number** and the **address** of your company (Your company › Factory settings) and
   of the customer must be filled in.
-- The **Payment Methods** and the **Accounting allocations** (Accounting menu)
-  decide which accounts the entries go to.
+- The **payment terms**, the **Payment Methods** and the **Accounting allocations**
+  (Accounting menu) decide the invoice due date and which accounts the entries go to.
 
 ## Overview
 
-**1.** Draft → **2.** Issue → **3.** Send → **4.** Payments → **5.** Reminders → **6.** Accounting export
+**1.** File validated (if required) → **2.** Delivery note and packages → **3.** Draft invoice → **4.** Issue → **5.** Payments → **6.** Reminders → **7.** Accounting export
 
 
 ---
 
-## 1. Check the draft
+## 1. The end-of-manufacturing file (if required)
+
+Some parts may only leave with a complete file (inspection records, certificates, reports)
+checked by an authorised person. If your company has set this up, an order line can
+**require this file**: until it is validated, the line goes neither on a delivery note nor
+on an invoice.
+
+The requirement comes:
+
+- either from the **business category** of the order (menu Methods › Business categories,
+  "End-of-manufacturing file required" switch): it applies to lines created afterwards;
+- or from a **line by line** choice, on the order.
+
+To require the file on a line: "Lines" tab of the order, tick the line, then menu
+**"Dossier" (File)** › **"Exiger le dossier" (Require the file)**.
+
+![Require the file](images/facturation/01-dossier-exiger.png)
+
+1. Tick the line concerned.
+2. Open the **"Dossier" (File)** menu (the number in brackets shows how many ticked lines
+   each action applies to).
+3. Click **"Exiger le dossier" (Require the file)**.
+
+The line then shows the red **"Dossier à valider" (File to validate)** badge.
+
+![File to validate](images/facturation/02-dossier-a-valider.png)
+
+As long as this badge is shown, creating the delivery note is refused, with a message
+naming the order and the line:
+
+![Delivery note refused](images/facturation/03-dossier-bl-refuse.png)
+
+The same badge warns you in the **Delivery notes › Deliverys notes request** and
+**Invoices › Invoices request** screens, before you try to create the document.
+
+![Badge in the delivery notes request](images/facturation/04-dossier-attente-bl.png)
+
+Once the file has been checked: tick the line, menu **"Dossier" (File)** › **"Valider le
+dossier" (Validate the file)**.
+
+![Validate the file](images/facturation/05-dossier-valider.png)
+
+The badge turns green, **"Dossier validé" (File validated)** (the date and the author of
+the validation appear when you hover over the badge). The line can be delivered and invoiced.
+
+![File validated](images/facturation/06-dossier-valide.png)
+
+> [!WARNING]
+> The block applies to **every** path: delivery note from the order or from the
+> delivery notes request, direct "New invoice" from the order, invoices request,
+> "Generate pending invoices", converting a proforma into an invoice. The proforma itself
+> is not blocked (it is paid before manufacturing).
+
+> [!WARNING]
+> A validation **can no longer be cancelled** once the line is delivered or invoiced,
+> even partly. And a line delivered before the file was required stays blocked at
+> invoicing until the file is validated.
+
+> [!TIP]
+> "No longer require the file" lifts the requirement on the ticked lines (after
+> confirmation): they can then be delivered and invoiced without it.
+
+Another possible block when creating the delivery note: a line covered by an **external
+concession** awaiting the customer's decision does not ship until the concession is decided
+(see the "Quality — non-conformities and inspection" guide).
+
+---
+
+## 2. Deliver: delivery note and packing list
+
+"Lines" tab of the order: tick the lines to deliver, then **"Nouveau BL" (New delivery
+note)** and confirm. The delivery note page opens.
+
+To print a **packing list** (content of each package, weights, dimensions), first enter
+the packages. **Packaging** tab of the delivery note, **New packaging** card: package
+reference, type (pallet, crate…), gross and net weight, dimensions, then at the bottom the
+**Content** section: the quantity of each delivery note line packed in this package.
+
+![Package content](images/facturation/07-colis-contenu.png)
+
+1. Quantity of the line in this package (empty = none). Under each line, the "already
+   packed elsewhere" reminder shows what is already in another package.
+2. Click "Submit". Repeat for each package.
+
+The packages are added to the list of the tab; the button on each row lets you change them,
+content included.
+
+![Packages of the delivery note](images/facturation/08-colis-liste.png)
+
+"Delivery info" tab, **Options** card: choose the **Packing list** print layout (and the
+language), then **PDF**.
+
+![Delivery note print menu](images/facturation/09-colis-impression.png)
+
+1. "Packing list" layout (the "Delivery note" layout prints the usual delivery note).
+2. **PDF** button.
+
+The list shows, package by package, the dimensions, the weights and the packed lines, with
+the number of packages and the total weights at the top. It contains **no price**.
+
+![Packing list](images/facturation/10-colis-pdf.png)
+
+> [!WARNING]
+> A line cannot be packed beyond its delivered quantity, all packages together: the
+> package is then refused with a message.
+
+> [!TIP]
+> Whatever is in no package appears in a "Not packed" block of the list. The total
+> weights are those **entered on the packages**, not the weight of the items.
+
+---
+
+## 3. Create the invoice
+
+Menu **Invoices › Invoices request**: the delivered lines not yet invoiced.
+
+![Invoices request](images/facturation/11-demande-facture.png)
+
+1. Choose the **customer**: their delivery note lines to invoice are shown.
+2. Tick "Add to new document" on the first line to invoice…
+3. …then on each of the others.
+4. Click **New invoice**: the draft invoice opens.
+
+> [!TIP]
+> "Generate pending invoices" creates in one go the invoices of all the pending lines
+> of the customer. The "New invoice" button on the delivery note page invoices the whole
+> delivery note.
+
+---
+
+## 4. Check the draft
 
 A draft invoice (status **In Progress**) can still be fully changed: quantities, prices
 and discounts are corrected directly in the "Invoice lines" tab.
 
-![Draft](images/facturation/01-brouillon-lignes.png)
+![Draft](images/facturation/12-brouillon-lignes.png)
 
 1. The banner reminds you that the invoice is a **draft** ("Brouillon").
-2. The **"Émettre la facture" (Issue the invoice)** button locks it (step 2).
+2. The **"Émettre la facture" (Issue the invoice)** button locks it (step 5).
 
 To invoice something that was not ordered (shipping costs, handling fees), fill in
 "Ajouter une ligne" (Add a line): **"Désignation" (Description)**, **"Qté" (Qty)**, **"P.U HT" (Unit price excl. VAT)**, then "Ajouter" (Add).
 
-![Add a line](images/facturation/02-brouillon-ajout-ligne.png)
+![Add a line](images/facturation/13-brouillon-ajout-ligne.png)
 
 "Invoice info" tab: check the customer, the address, the contact and the **due
-date** (computed from the order's payment terms), then "Update".
+date**, then "Update".
 
-![Due date](images/facturation/03-brouillon-echeance.png)
+![Due date](images/facturation/14-brouillon-echeance.png)
+
+The due date is computed when the invoice is created, from the **payment terms of the
+order**: first the months, then the days, then the end of month if the terms say so.
+Example: "30 days end of month" for an invoice dated 31 October gives 30 November. An order
+without payment terms uses the default terms; without any terms at all, the due date is
+30 days.
 
 > [!WARNING]
 > The invoice **number** is given to the invoice as soon as it is created, even as a draft.
 > Make all your corrections **before** issuing it.
 
+> [!TIP]
+> An invoice grouping several orders uses the payment terms of the first one.
+
 ---
 
-## 2. Issue the invoice
+## 5. Issue the invoice
 
 "Invoice lines" tab: click **"Émettre la facture" (Issue the invoice)** and confirm. The invoice
 moves to the **Send** status: its lines are locked, and the **PDF** and
 **E-mail** buttons appear in the Options card.
 
-![Invoice issued](images/facturation/04-emise.png)
+![Invoice issued](images/facturation/15-emise.png)
 
 The **Factur-X** version (the PDF that holds the structured data of the electronic
 invoice) is downloaded from the invoice list, with the yellow button.
 
-![Factur-X button](images/facturation/05-liste-facturx.png)
+![Factur-X button](images/facturation/16-liste-facturx.png)
 
 > [!WARNING]
 > The steps in the banner at the top of the invoice (In Progress, Send, Paid…) **change the
@@ -82,7 +223,7 @@ invoice contact, with the PDF attached.
 
 ---
 
-## 3. Record payments
+## 6. Record payments
 
 "Règlements" (Payments) tab: enter each payment received.
 
@@ -91,16 +232,16 @@ invoice contact, with the PDF attached.
 3. **"Référence" (Reference)**: transfer or cheque number.
 4. Click "Enregistrer" (Save).
 
-![Enter a payment](images/facturation/06-reglement-saisie.png)
+![Enter a payment](images/facturation/17-reglement-saisie.png)
 
 The banner shows what has been paid and the **amount still due**. A first partial payment moves
 the invoice to **Pending**.
 
-![Partial payment](images/facturation/07-reglement-partiel.png)
+![Partial payment](images/facturation/18-reglement-partiel.png)
 
 When the amount due drops to zero, the invoice moves to **Paid** and the tab shows **"Soldée" (Settled)**.
 
-![Settled invoice](images/facturation/11-soldee.png)
+![Settled invoice](images/facturation/22-soldee.png)
 
 > [!WARNING]
 > Only record a payment on an **issued** invoice: the software accepts it on
@@ -111,13 +252,13 @@ When the amount due drops to zero, the invoice moves to **Paid** and the tab sho
 
 ---
 
-## 4. Chase unpaid invoices
+## 7. Chase unpaid invoices
 
 Menu **Invoices › Invoices to chase**: the invoices that are **issued, overdue and not fully paid**,
 grouped by customer. **Nothing is sent automatically**: each reminder starts from your
 decision.
 
-![Invoices to chase](images/facturation/08-relances-liste.png)
+![Invoices to chase](images/facturation/19-relances-liste.png)
 
 The **suggested level** follows how late the invoice is, without ever skipping a step:
 
@@ -134,14 +275,14 @@ Two ways to chase a customer:
   e-mail. Choose the **Channel**, write down what was said (promise to pay…), then
   "Save the reminder".
 
-![Log a call](images/facturation/09-relance-appel.png)
+![Log a call](images/facturation/20-relance-appel.png)
 
-![Reminder saved](images/facturation/10-relance-enregistree.png)
+![Reminder saved](images/facturation/21-relance-enregistree.png)
 
 Each reminder raises the invoice level and is shown in the **Reminders** card
 of the invoice.
 
-![Reminder history](images/facturation/12-historique-relances.png)
+![Reminder history](images/facturation/23-historique-relances.png)
 
 > [!TIP]
 > The texts of the reminder e-mails are set in "Reminder levels" (button at the
@@ -149,17 +290,17 @@ of the invoice.
 
 ---
 
-## 5. Make a credit note
+## 8. Make a credit note
 
 A credit note cancels all or part of an **issued** invoice (return, goodwill gesture, mistake).
 "Invoice lines" tab: tick the lines concerned, then **New credit note**.
 
-![Create a credit note](images/facturation/13-avoir-creation.png)
+![Create a credit note](images/facturation/24-avoir-creation.png)
 
 The credit note opens with the **Pending** status. Set it to **Approved** once validated, or to
 **Rejected** if it must not count. Its PDF is in the Options card.
 
-![Credit note](images/facturation/14-avoir-fiche.png)
+![Credit note](images/facturation/25-avoir-fiche.png)
 
 > [!WARNING]
 > A ticked line is taken **for its whole quantity**. A credit note cannot be deleted:
@@ -175,21 +316,21 @@ The credit note opens with the **Pending** status. Set it to **Approved** once v
 
 ---
 
-## 6. Follow the customer outstanding
+## 9. Follow the customer outstanding
 
 Company page, **Dashboard** tab, **Customer outstanding** card: what the customer owes you
 (invoices not fully paid) and what they have ordered but not yet been invoiced for.
 
-![Customer outstanding](images/facturation/15-encours.png)
+![Customer outstanding](images/facturation/26-encours.png)
 
 > [!TIP]
 > In the "Detail" tab of the company page, a **credit limit** can trigger a warning or
 > block new orders and delivery notes above a set amount. Invoicing itself is
-> never blocked.
+> never blocked by the credit limit.
 
 ---
 
-## 7. Pass on to your accountant
+## 10. Pass on to your accountant
 
 Menu **Your company › Imports/Exports**, **Export FEC** tab (FEC: French accounting entries file):
 
@@ -198,7 +339,7 @@ Menu **Your company › Imports/Exports**, **Export FEC** tab (FEC: French accou
 2. Choose the **period**, then "Submit": the entries to export are shown.
 3. Tick the entries, then **CSV**, **XLS** or **PDF**.
 
-![FEC export](images/facturation/16-export-fec.png)
+![FEC export](images/facturation/27-export-fec.png)
 
 > [!WARNING]
 > The export is **final**: exported entries leave the list and cannot be
@@ -215,7 +356,7 @@ Menu **Your company › Imports/Exports**, **Export FEC** tab (FEC: French accou
 Menu **Your company › "Intégrations" (Integrations)**, **"Facturation électronique (PDP)" (Electronic invoicing (PDP))** card:
 the e-invoicing platform (PDP) used to send the invoices, and its status.
 
-![Integrations](images/facturation/17-integrations-pdp.png)
+![Integrations](images/facturation/28-integrations-pdp.png)
 
 When a platform is set up, each invoice shows a **"Facturation
 électronique" (Electronic invoicing)** card with its status (filed, received, accepted, paid…) and a filing button.
@@ -225,13 +366,34 @@ When a platform is set up, each invoice shows a **"Facturation
 > is rejected: a rejected invoice is corrected with a new invoice, not with a
 > new filing.
 
+## What next?
+
+- Set up **payment terms**, accounts and journals: "Accounting — setup and link with the
+  accountant" guide.
+- Handle a **customer return** or a non-conformity after delivery: "Quality —
+  non-conformities and inspection" guide.
+
 ## Frequently asked questions
 
+**The delivery note or the invoice is refused: "End-of-manufacturing file not validated".**
+The line named in the message requires a file that is not validated yet. Have it validated
+by an authorised person (step 1), or lift the requirement if it does not apply.
+
+**I do not see the "File" menu on the order.**
+You need the permission to validate the end-of-manufacturing file (Admin role by default).
+
 **I see neither "PDF" nor "E-mail".**
-The invoice is still a draft: issue it (step 2).
+The invoice is still a draft: issue it (step 5).
 
 **My invoice does not appear in the reminders.**
 It is not overdue, not issued, or already fully paid.
+
+**The due date is not the one I expected.**
+It follows the payment terms of the order (information tab of the order). Correct it if
+needed in the "Invoice info" tab while the invoice is still a draft.
+
+**"The code has already been taken" when creating the invoice.**
+The number suggested in "External ID" is already used: enter the next number and try again.
 
 **The Factur-X or the e-mail is refused.**
 The SIREN, the VAT number or the address of your company or of the customer is missing.

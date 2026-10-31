@@ -1,6 +1,6 @@
-*⏱ 30 min · updated 2026-10-25 · [Version française](Mettre-en-route-son-instance-(FR))*
+*⏱ 30 min · updated 2026-10-31 · [Version française](Mettre-en-route-son-instance-(FR))*
 
-**The settings to make at the start — company, numbering, accounting, task workflow, revenue target, roles, users, email and imports — in the right order.**
+**The settings to make at the start — company, numbering, accounting, business categories, task workflow, revenue target, roles and rights, users, email, imports and operating options — in the right order.**
 
 **Goal**: prepare a new instance before the first quotes, in the right order, so that
 your documents are correct from day one.
@@ -12,20 +12,27 @@ your documents are correct from day one.
 
 ## In what order
 
-**1.** Setup wizard → **2.** Factory settings → **3.** Accounting → **4.** Methods → **5.** Task workflow → **6.** Revenue target → **7.** Roles and users → **8.** Email → **9.** Imports
+**1.** Setup wizard → **2.** Factory settings → **3.** Accounting → **4.** Methods and business categories → **5.** Task workflow → **6.** Revenue target → **7.** Roles and users → **8.** Email → **9.** Imports → **10.** Operating options
 
 
 ## 1. The setup wizard
 
-When you first log in, a wizard asks for the information the application cannot work
-without: the **company** (name, address, SIREN (French company number), VAT number,
+When you first log in, an 8-step wizard asks for the information the application cannot
+work without: the **company** (name, address, SIREN (French company number), VAT number,
 logo), a **VAT** rate, a **payment condition**, a **payment method**, a **delivery
-method** and a **unit**. Each value you enter becomes the **default** value.
+method**, a **unit**, your **role** (with its permissions) and the **estimated budget** of
+the current year. Each value you enter becomes the **default** value.
+
+The wizard is shown in the language of the page address: `/en/…` in English, `/fr/…` in
+French.
 
 > [!WARNING]
-> At the end of the wizard, check that your account has a **role** (step 6) and
-> that a **revenue target** exists for the current year (step 5). Without a target, the
-> dashboard sends you back to the entry screen.
+> At the "Role & Rights" step, every permission is ticked by default: this is intended
+> for the first account, which administers the instance. Menus have a readable label,
+> specific rights (sign-offs, overrides) their technical name: their description can be
+> read later in **Roles & permissions** (step 7). Also check that a **revenue target**
+> exists for the current year (step 6): without a target, the dashboard sends you back to
+> the entry screen.
 
 > [!TIP]
 > Everything the wizard asks for can be changed later in the screens below.
@@ -104,10 +111,53 @@ The **payment method** also holds the cash account used for payment receipt entr
 
 ---
 
-## 4. Methods
+## 4. Methods and business categories
 
 Units, services and hourly rates, families, sections, resources… Follow the guide
 "Methods, the workshop dictionary".
+
+### Business categories
+
+Menu **Methods › Business categories**. A category classifies your business (flow
+metering, pyrometry, mechanics…). It is chosen on the opportunity, then carries over by
+itself to the quote created from it and to the order converted from the quote. It can
+also impose rules.
+
+![Business categories](images/mise-en-route/09-categories-affaire.png)
+
+In "New category", fill in the **Code** (it cannot be changed afterwards), the **Label**
+and the display **Order**, then set the three requirements:
+
+1. **Required operations**: the work centres that the routing of every line of a quote in
+   this category must contain. Without them, converting the quote into an order is
+   refused, unless overridden with a reason (`required-operations-override` right).
+2. **End-of-manufacturing file required**: the lines of orders in this category will need
+   a validated file before the delivery note and the invoice.
+3. **Risk register required**: the order's contract review warns as long as no risk has
+   been recorded on the affair. Warning only, the sign-off remains possible.
+
+Finish with "Submit". To change a category: "Edit" button on its line (same settings,
+plus the **Active** box), then "Update".
+
+> [!WARNING]
+> The end-of-manufacturing file only applies to order lines created **after** the
+> setting: existing lines do not change.
+
+> [!TIP]
+> A category already in use cannot be deleted: untick **Active**. It is no longer
+> offered but stays on the documents that carry it.
+
+### Loss reasons
+
+Menu **Methods › Loss reasons**: the reasons offered when a quote is set to **Lost** or an
+opportunity to **Closed lost** (price, lead time, technical, competitor, no follow-up).
+They feed the lost business indicator of the Quotes screen.
+
+![Loss reasons](images/mise-en-route/10-motifs-perte.png)
+
+> [!WARNING]
+> As soon as at least one reason is **active**, a reason is required to set a quote or
+> an opportunity to lost. To never ask for one, deactivate them all.
 
 ---
 
@@ -117,7 +167,7 @@ Menu **Your company › Task Workflow**: the statuses that manufacturing operati
 through. Without any status, quotes, orders, purchases and production send you
 to this screen.
 
-![Task workflow](images/mise-en-route/09-flux-taches.png)
+![Task workflow](images/mise-en-route/11-flux-taches.png)
 
 Create the statuses in this order, choosing their title from the list:
 **Open**, **Started**, **In progress**, **Finished**, **Suspended**, **To RFQ**,
@@ -135,7 +185,7 @@ Create the statuses in this order, choosing their title from the list:
 Menu **Your company › Estimated budget**: the revenue target,
 month by month, shown on the dashboard.
 
-![Revenue target](images/mise-en-route/10-objectif-ca.png)
+![Revenue target](images/mise-en-route/12-objectif-ca.png)
 
 > [!WARNING]
 > A target is mandatory for the **current year**: remember to enter the one for
@@ -148,10 +198,19 @@ month by month, shown on the dashboard.
 ### Roles and permissions
 
 Menu **Your company › Roles & permissions**. A **role** groups **permissions**:
-one permission per menu (quotes, orders, purchases, accounting…) plus a few specific
-rights (reminders, credit limit, approval of quality plans…).
+one permission per menu (quotes, orders, purchases, accounting…) plus **specific
+rights** that allow a sign-off or an override.
 
-![Roles and permissions](images/mise-en-route/11-roles.png)
+![Roles and permissions](images/mise-en-route/13-roles.png)
+
+1. Click "Edit" on the role's line.
+2. Tick its permissions, then "Update".
+
+Each permission is shown with its **description**: what it opens, in one sentence. In the
+list of roles, the description also appears when hovering over a permission, and the
+"Permissions" tab lists them all.
+
+![Description of each right](images/mise-en-route/14-role-droits.png)
 
 - Keep the **Admin** role for the administrator: new permissions added by
   updates are given to it automatically.
@@ -161,11 +220,41 @@ rights (reminders, credit limit, approval of quality plans…).
 > [!WARNING]
 > The "Delete" buttons act without confirmation.
 
+#### Specific rights to assign
+
+Recent updates added sign-off and override rights. They are only given to the **Admin**
+role: add them to the roles of the people in charge.
+
+| Permission | What it allows | Give it for example to |
+|---|---|---|
+| `contract-review-approve` | Sign off (approve or reject) an order's contract review and its amendments | Management, sales manager |
+| `order-price-recalculate` | Switch an order line back to calculated price after preparation (reason required) | Sales manager |
+| `required-operations-override` | Convert a quote into an order although a required operation is missing (reason required) | Methods manager |
+| `affair-risk-close` | Close a critical risk in an affair's risk register | Project manager, management |
+| `production-release` | Grant or cancel the production release of order lines | Production manager |
+| `task-release` | Sign off a finished phase (work centres with "Release sign-off required") | Inspector, workshop manager |
+| `dossier-validate` | Validate a line's end-of-manufacturing file (unblocks delivery note and invoice) | Quality |
+| `quality-derogation-validate` | Set a derogation to "Validated" | Quality manager |
+| `reception-document-check` | Sign off the certificates of receipt lines | Quality, stores |
+| `unqualified-supplier-override` | Order from an unqualified supplier (reason required) | Purchasing manager |
+| `purchase-quality-clauses-manage` | Manage the quality clauses of purchase orders | Quality manager |
+| `audit-access-log` | View and export the access log | Administrator |
+
+> [!WARNING]
+> Special case: `products-edit` (change the product base) was given automatically to
+> **every role** that had the Products menu. Remove it from roles that should only view
+> products: they keep read access (`products-menu`).
+
+> [!TIP]
+> The other specific rights (`credit-limit-override`, `invoice-reminders-send`,
+> `inspection-plans-edit`, `inspection-plans-approve`, `accounting-manage`) read the same
+> way: their description is shown under their name.
+
 ### Users
 
 Menu **Human resources › Users list**.
 
-![User list](images/mise-en-route/12-utilisateurs.png)
+![User list](images/mise-en-route/15-utilisateurs.png)
 
 A new user registers themselves (registration page, if your installer has
 enabled it) or is imported from the company directory (LDAP). They must then **confirm their
@@ -174,11 +263,11 @@ email address**: so the email configuration (step 8) must be done first.
 To give them their rights: open their record, **HR information** tab, choose their
 **Role**, then "Update".
 
-![User role](images/mise-en-route/13-utilisateur-role.png)
+![User role](images/mise-en-route/16-utilisateur-role.png)
 
 > [!WARNING]
-> For a user without a role, the list shows the first role: it will be given to them
-> when you save. Check it before saving. You cannot change your own role.
+> A user without a role shows "—": left as is, they remain without a role and see no
+> menu. You cannot change your own role (the field does not appear on your own record).
 
 ---
 
@@ -187,7 +276,7 @@ To give them their rights: open their record, **HR information** tab, choose the
 Menu **Your company › Email settings**: the sending server (SMTP) that sends
 quotes, invoices, reminders and notifications.
 
-![Email configuration](images/mise-en-route/14-email.png)
+![Email configuration](images/mise-en-route/17-email.png)
 
 Fill in the server, port, encryption, username and password,
 the sender address and name, then "Save" and **"Send a test email"**.
@@ -203,7 +292,7 @@ the sender address and name, then "Save" and **"Send a test email"**.
 Menu **Your company › Imports/Exports**: import customers, products, quotes
 and orders from a CSV file.
 
-![Customer import](images/mise-en-route/15-import-clients.png)
+![Customer import](images/mise-en-route/18-import-clients.png)
 
 1. Choose the CSV file, and indicate whether it has a **header line**.
 2. For each field, enter the **number of the column** that contains it.
@@ -216,13 +305,108 @@ and orders from a CSV file.
 
 ---
 
+---
+
+## 10. Operating options
+
+A few settings are not in the application: they are set in the server's **configuration
+file**. Ask your installer for them, quoting the setting's name. Guides that depend on an
+option only appear in the **Guides** menu when it is enabled.
+
+### Time zone (`APP_TIMEZONE`)
+
+Without this setting, the application counts hours in universal time: in France, clock-in
+times and the "now" line of the schedule are then **1 hour behind in winter, 2 hours in
+summer**. Ask for `APP_TIMEZONE=Europe/Paris` (or your own time zone) at installation.
+
+> [!WARNING]
+> Changing the time zone of an instance already in use shifts the reading of hours
+> already recorded: set it before the first clock-ins.
+
+### Production release required (`PRODUCTION_REQUIRE_RELEASE`)
+
+Disabled by default. When enabled, a production operation cannot start until its order
+line has received its **production release**.
+
+> [!NOTE]
+> With the "mandatory release for production" (`PRODUCTION_REQUIRE_RELEASE=true`) option:
+
+The option is **enabled** on your instance: give the `production-release` right to the
+people who release production, otherwise the workshop cannot start any operation. The
+release is given on the order record, line by line or on the ticked lines.
+
+*End of the "mandatory release for production" (`PRODUCTION_REQUIRE_RELEASE=true`) option section.*
+
+> [!NOTE]
+> Without the "mandatory release for production" (`PRODUCTION_REQUIRE_RELEASE=true`) option:
+
+The option is **disabled** on your instance: no operation is blocked and nothing about the
+production release is shown.
+
+*End of the "mandatory release for production" (`PRODUCTION_REQUIRE_RELEASE=true`) option section.*
+
+
+### Qualified supplier required (`PURCHASES_REQUIRE_QUALIFIED_SUPPLIER`)
+
+Disabled by default. When enabled, a purchase order can only be created or validated with
+a supplier whose latest evaluation is **approved** and up to date.
+
+> [!NOTE]
+> With the "mandatory qualified supplier" (`PURCHASES_REQUIRE_QUALIFIED_SUPPLIER=true`) option:
+
+The option is **enabled** on your instance: evaluate your usual suppliers (company record,
+evaluation tab) before ordering. For an urgent order with an unqualified supplier, the
+`unqualified-supplier-override` right allows going ahead with a reason.
+
+*End of the "mandatory qualified supplier" (`PURCHASES_REQUIRE_QUALIFIED_SUPPLIER=true`) option section.*
+
+> [!NOTE]
+> Without the "mandatory qualified supplier" (`PURCHASES_REQUIRE_QUALIFIED_SUPPLIER=true`) option:
+
+The option is **disabled** on your instance: no order is blocked and no qualification
+status is shown.
+
+*End of the "mandatory qualified supplier" (`PURCHASES_REQUIRE_QUALIFIED_SUPPLIER=true`) option section.*
+
+
+### Access log (`AUDIT_LOG_READS`)
+
+Disabled by default. When enabled, the application records **who opened** sensitive
+records: opportunities, quotes, orders, order lines, document files and batches. The same
+record opened several times by the same person is only recorded once every 10 minutes.
+
+> [!NOTE]
+> With the "access log" (`AUDIT_LOG_READS=true`) option:
+
+The option is **enabled** on your instance. The log is read in **Your company › Access
+log** (`audit-access-log` right): filters by user, record type, number and dates, and CSV
+export.
+
+![Access log](images/mise-en-route/19-journal-consultations.png)
+
+> [!TIP]
+> The log is kept for 365 days, then purged with the change history.
+
+*End of the "access log" (`AUDIT_LOG_READS=true`) option section.*
+
+> [!NOTE]
+> Without the "access log" (`AUDIT_LOG_READS=true`) option:
+
+The option is **disabled** on your instance: the **Access log** screen exists but records
+nothing, and says so in a banner.
+
+*End of the "access log" (`AUDIT_LOG_READS=true`) option section.*
+
+
+---
+
 ## What next?
 
 Each user can choose the look of the application: user menu (top
 right) › **Profile**, **Appearance** tab (skin and main colour). Light
 or dark mode is set with the button in the top bar.
 
-![Appearance](images/mise-en-route/16-apparence.png)
+![Appearance](images/mise-en-route/20-apparence.png)
 
 Your instance is ready: follow the guide **"From prospect to invoice"** for the first
 quote.
@@ -236,11 +420,27 @@ or a unit is missing.
 **"Aucune TVA ou unité par défaut configurée" (No default VAT or unit configured) when creating a line.**
 No VAT rate or no unit is set "By default" ("Edit" window).
 
+**I cannot set a quote to "Lost".**
+A loss reason is required as soon as at least one reason is active (step 4): choose one in
+the window that opens.
+
+**Converting a quote into an order is refused: "Required operations missing".**
+The quote's business category requires work centres that are missing from the routing
+(step 4). Complete the routing, or have someone with `required-operations-override`
+convert it.
+
 **The dashboard sends me to the revenue target.**
 There is no target for the current year (step 6).
 
 **A user cannot see a menu.**
-Their role does not have the permission for that menu (step 7).
+Their role does not have the permission for that menu (step 7), or they have no role.
+
+**A sign-off or an override is refused.**
+The user's role does not have the matching specific right: read the descriptions in
+**Roles & permissions** (step 7).
+
+**Clock-in times are one or two hours off.**
+The time zone is not set (step 10, `APP_TIMEZONE`).
 
 ---
 *This guide is also available in the application: Guides menu.*
